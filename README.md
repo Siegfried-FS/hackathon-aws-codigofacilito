@@ -4,7 +4,7 @@
 
 Proyecto del *Hackathon AWS* de Código Facilito (11 al 14 de diciembre de 2026), reto **Videojuegos**.
 
-- Demo: DEMO_URL
+- Demo: https://main.dxvgwnj4b88fe.amplifyapp.com
 - Video: https://youtu.be/UEy31AnxFw0
 - Licencia: MIT
 
