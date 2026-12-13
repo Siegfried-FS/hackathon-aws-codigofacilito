@@ -46,10 +46,9 @@ Conclusión: Lambda, DynamoDB y Cognito son gratis para siempre a esta escala. A
 
 ## Costo real
 
-Cuenta donde corre la demo, del 1 al 12 de diciembre de 2026 (AWS Cost Explorer, cifras estimadas): **0.00 USD** en total. Lambda, DynamoDB, Cognito, API Gateway, Polly y CloudFront no registran cargo; S3 suma menos de una milésima de centavo.
+Cuenta donde corre la demo, desde el despliegue hasta el 13 de diciembre de 2026 (AWS Cost Explorer, cifras estimadas): **0.00 USD** en total. Lambda, DynamoDB, Cognito, API Gateway, Polly y CloudFront no registran cargo; S3 suma menos de una milésima de centavo.
 
 ## Cómo reducir más
 
 - Subir el intervalo de sondeo a 3 o 4 s.
 - Pasar a WebSocket API si hay muchas salas simultáneas.
-- Desactivar la generación de imágenes (ya está fuera de la interfaz).

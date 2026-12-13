@@ -10,7 +10,6 @@ body > * { position: relative; z-index: 1; }
 main { outline: none; min-height: 70vh; }
 .skip-link { position: absolute; left: -999px; top: 8px; z-index: 2000; background: var(--color-cempasuchil); color: #1b1000; padding: 8px 14px; border-radius: 8px; font-weight: 800; }
 .skip-link:focus { left: 8px; }
-:focus-visible { outline: 3px solid var(--color-cempasuchil); outline-offset: 2px; }
 .loading { padding: calc(var(--nav-height) + 80px) 16px 80px; text-align: center; color: var(--text-muted); }
 .muted { color: var(--text-muted); }
 .small { font-size: 0.82rem; }
@@ -71,23 +70,15 @@ button.game-card { width: 100%; text-align: left; color: inherit; font: inherit;
 .feature-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
 .feature-grid.four { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 .feature-grid.three { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-.feature, .pillar-card, .mv-card { text-align: left; padding: 22px; }
+.feature { text-align: left; padding: 22px; }
 .feature-icon { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; font-size: 1.3rem; color: var(--color-cempasuchil);
   background: rgba(232, 167, 48, 0.1); border: 1px solid var(--border-retro-bright); margin-bottom: 12px; }
-.feature h3, .pillar-card h3 { font-size: 1.05rem; }
-.feature p, .pillar-card p { margin-bottom: 6px; text-align: left; hyphens: none; }
-.pillar-by { font-size: 0.75rem; font-weight: 800; }
-.mv-grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); max-width: 1000px; margin: 0 auto; }
-.mv-card h2 { font-family: var(--font-titular); font-size: 1.6rem; margin-bottom: 8px; }
-.mv-card p { font-size: 1rem; line-height: 1.7; }
-.chips-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 18px; }
-.small-title { font-size: 1.3rem; margin-top: 34px; }
+.feature h3 { font-size: 1.05rem; }
+.feature p { margin-bottom: 6px; text-align: left; hyphens: none; }
 .story { max-width: 820px; }
 .story p { color: var(--text-muted); font-size: 1rem; line-height: 1.8; margin-bottom: 16px; }
 .story strong { color: var(--text-main); }
 .community-card { text-align: left; display: flex; flex-direction: column; justify-content: space-between; }
-.community-card .community-logo { margin: 0 0 12px; }
-.community-role { font-size: 0.8rem !important; font-weight: 800; margin-bottom: 10px !important; }
 .credits { color: var(--text-muted); line-height: 1.9; padding-left: 1.2rem; }
 .footer a { color: var(--color-cempasuchil); }
 
@@ -159,9 +150,6 @@ button.game-card { width: 100%; text-align: left; color: inherit; font: inherit;
 .lot-card.has-image .lot-art img { width: 100%; max-width: none; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
 .lot-name { font: 0.72rem/1.1 var(--font-titular); text-transform: uppercase; letter-spacing: 0.02em; }
 .lot-back { color: var(--color-terracota); font-size: 2rem; }
-.lot-xs { width: 64px; padding: 4px 3px 3px; border-width: 2px; }
-.lot-xs .lot-name { font-size: 0.5rem; }
-.lot-xs .lot-num { font-size: 0.55rem; }
 .lot-md { width: 150px; aspect-ratio: 3 / 4; }
 .lot-md .lot-art img { max-width: 80px; }
 .lot-md .lot-name { font-size: 0.85rem; }
@@ -169,7 +157,6 @@ button.game-card { width: 100%; text-align: left; color: inherit; font: inherit;
 .lot-xl .lot-num { font-size: 1.2rem; }
 .lot-xl .lot-art img { max-width: 120px; }
 .lot-xl .lot-name { font-size: 1.15rem; }
-.lot-sm { width: 100%; height: 100%; }
 
 .ac-levels { display: grid; gap: 10px; }
 .ac-level { display: block; width: 100%; text-align: left; padding: 14px 16px; border-radius: 14px; border: 1px solid var(--border-retro); background: rgba(0, 0, 0, 0.25); color: var(--text-main); cursor: pointer; font: inherit; }
@@ -200,8 +187,6 @@ button.game-card { width: 100%; text-align: left; color: inherit; font: inherit;
 .ac-cell::before { display: none; }
 .ac-cell:hover { transform: translateY(-2px) !important; }
 .ac-cell.marked::after { content: none !important; }
-.ac-cell .lot-sm { border-width: 2px; padding: 5px 3px 4px; }
-.ac-cell .lot-sm .lot-name { font-size: clamp(0.5rem, 1.5vw, 0.72rem); }
 .frijol { position: absolute; left: 50%; top: 46%; width: 34%; aspect-ratio: 1.45; translate: -50% -50%; border-radius: 50%; rotate: -24deg;
   background: radial-gradient(ellipse at 35% 30%, #a0633a 0 18%, #5b2f16 45%, #2e150a 100%); box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
   opacity: 0; scale: 0.4; transition: opacity 0.15s ease, scale 0.2s cubic-bezier(0.2, 1.6, 0.4, 1); pointer-events: none; z-index: 5; }
@@ -229,7 +214,6 @@ button.game-card { width: 100%; text-align: left; color: inherit; font: inherit;
 .btn-trivia-opt.correct { border-color: #7FD868; background: rgba(90, 140, 79, 0.3); }
 .btn-trivia-opt.wrong { border-color: #ff8a7a; background: rgba(168, 69, 53, 0.3); }
 .trivia-feedback { margin-top: 10px; font-weight: 700; color: var(--color-cempasuchil); min-height: 1.4em; }
-.challenge-quote { font-size: 1.15rem; font-style: italic; color: var(--color-cempasuchil); margin-top: 6px; }
 
 /* ---------------------------------------------------------------- pirinola: what each person gets */
 .roll-me { display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 14px; margin: 10px 0 4px;
@@ -238,13 +222,6 @@ button.game-card { width: 100%; text-align: left; color: inherit; font: inherit;
 .roll-me > i { font-size: 1.7rem; flex: none; width: 2.2rem; text-align: center; }
 .roll-me strong { display: block; font-size: 1.15rem; line-height: 1.25; color: var(--text-main); }
 .roll-me small { display: block; margin-top: 2px; color: var(--text-muted, #c9b8a6); }
-.roll-me--gain { border-color: #7FD868; background: rgba(90, 140, 79, 0.28); }
-.roll-me--gain > i { color: #7FD868; }
-.roll-me--loss { border-color: #ff8a7a; background: rgba(168, 69, 53, 0.3); }
-.roll-me--loss > i { color: #ff8a7a; }
-.roll-me--none > i { color: var(--color-cempasuchil); }
-.roll-me--warn { border-color: #ffb347; background: rgba(232, 167, 48, 0.2); }
-.roll-me--warn > i { color: #ffb347; }
 .mine-chips { display: block; flex-basis: 100%; margin-top: 4px; font-size: 0.95rem; }
 .pot-box .mine-chips b { font: 800 1rem var(--font-cuerpo); color: var(--text-main); }
 .pot-box { flex-wrap: wrap; }
@@ -256,8 +233,6 @@ button.game-card { width: 100%; text-align: left; color: inherit; font: inherit;
 .rules-box summary { cursor: pointer; font-weight: 700; color: var(--color-cempasuchil); }
 .rules-box ul { margin: 8px 0 2px 1.1rem; padding: 0; display: grid; gap: 6px; }
 [data-theme='claro'] .roll-me { background: rgba(122, 64, 32, 0.06); }
-[data-theme='claro'] .roll-me--gain { background: rgba(90, 140, 79, 0.2); }
-[data-theme='claro'] .roll-me--loss { background: rgba(168, 69, 53, 0.15); }
 
 /* ---------------------------------------------------------------- room name, dialogs */
 .name-row { display: flex; gap: 8px; align-items: stretch; }
@@ -385,9 +360,6 @@ button.game-card { width: 100%; text-align: left; color: inherit; font: inherit;
   font-weight: 700; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5); transition: translate 0.25s ease, opacity 0.25s ease, visibility 0.25s; }
 .ac-toast.show { translate: -50% 0; opacity: 1; visibility: visible; }
 .ac-toast i { color: var(--color-cempasuchil); }
-.ac-toast[data-kind='error'] { border-color: var(--color-chile-rojo); }
-.ac-toast[data-kind='error'] i { color: #ff8a7a; }
-.ac-toast[data-kind='win'] i { color: #7FD868; }
 
 /* light palette tweaks */
 [data-theme='claro'] .ac-input, [data-theme='claro'] .score-row, [data-theme='claro'] .host-game, [data-theme='claro'] .game-pick-opt, [data-theme='claro'] .ac-level,
@@ -400,10 +372,6 @@ button.game-card { width: 100%; text-align: left; color: inherit; font: inherit;
 @media (prefers-reduced-motion: reduce) { .frijol { transition: none; } }
 
 /* About: request flow */
-.arch-flow { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 8px 0 24px; padding: 0; counter-reset: step; }
-.arch-flow li { position: relative; display: grid; gap: 4px; justify-items: center; text-align: center; padding: 14px 10px; border-radius: 12px; border: 1px solid rgba(232, 167, 48, 0.35); background: rgba(232, 167, 48, 0.06); }
-.arch-flow li i { font-size: 1.4rem; color: var(--color-cempasuchil); }
-.arch-flow li span { font-size: 0.85rem; color: var(--text-muted); }
 
 /* Return code */
 .return-code { display: block; margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: rgba(232, 167, 48, 0.1); border: 1px dashed rgba(232, 167, 48, 0.6); font: 700 0.95rem ui-monospace, monospace; letter-spacing: 0.04em; word-break: break-all; user-select: all; }

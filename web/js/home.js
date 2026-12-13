@@ -135,7 +135,7 @@ export async function renderHome(root) {
       h('p', { class: 'hero-desc' }, 'Lotería, Pirinola, Papalote y Deploy fallido para aprender los servicios de AWS jugando, en salas privadas de hasta 16 personas con marcador, niveles y narración con voz.'),
       h('div', { class: 'row center' },
         h('button', { class: 'btn-primary', type: 'button', onclick: scrollToPlay }, fa('gamepad'), ' Jugar ahora'),
-        h('a', { class: 'btn-secondary', href: '#/acerca' }, fa('heart'), ' Nuestra historia')))),
+        h('a', { class: 'btn-secondary', href: '#/acerca' }, fa('circle-info'), ' Acerca del proyecto')))),
     h('section', { class: 'section', id: 'juegos' }, h('div', { class: 'section-container' },
       h('h2', { class: 'section-title' }, 'Minijuegos del Arcade'),
       h('p', { class: 'section-subtitle' }, 'Tradiciones mexicanas con un toque cloud y un reto de servicios de AWS. Elige uno para empezar tu sala.'),

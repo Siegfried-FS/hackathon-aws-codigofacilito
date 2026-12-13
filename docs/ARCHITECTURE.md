@@ -20,7 +20,7 @@ flowchart LR
 
 **Hosting desde GitHub.** Amplify Hosting construye la web en cada push a `main` (`amplify.yml`): copia `web/` y `themes/` y escribe `config.json` con variables de entorno que define CDK (región, cliente de Cognito, URL de la API y de medios). El código público y el sitio desplegado son siempre la misma versión.
 
-**Medios aparte.** El audio de Polly y las temáticas generadas viven en un bucket privado servido por su propia distribución de CloudFront (Origin Access Control). La API acepta CORS de cualquier origen porque usa token Bearer y no cookies.
+**Medios aparte.** El audio de Polly vive en un bucket privado servido por su propia distribución de CloudFront (Origin Access Control). La API acepta CORS de cualquier origen porque usa token Bearer y no cookies.
 
 **Identidad de invitado (Cognito sin login).** No hay botón de "iniciar sesión" ni login con Google. La primera vez que alguien abre el sitio, el navegador crea en silencio una cuenta de Cognito con un usuario y una contraseña aleatorios (por ejemplo `g3f9a...`), y una función Lambda `PreSignUp` la confirma sin pedir correo. Esas credenciales se guardan en `localStorage` del navegador. Con ellas el navegador obtiene un token JWT firmado por Cognito, y lo manda en cada jugada. API Gateway revisa la firma antes de llamar a Lambda, así que nadie puede hacerse pasar por otro jugador ni llamar a la API sin token. El apodo que escribe la persona solo es el nombre visible en la sala; la identidad real es el `sub` del token. Para cambiar de dispositivo, la sala muestra un **código de regreso**: el código de la sala seguido de las mismas credenciales aleatorias (44 caracteres). Al pegarlo en otro navegador se entra directo a esa sala con el apodo de antes; primero se inicia sesión con Cognito y solo si funciona se reemplaza la identidad local. No contiene datos personales, pero quien lo tenga puede jugar como esa persona. Se descartaron el login con Google (pide correo y no sirve para menores de 13 años sin supervisión) y que cada quien invente una contraseña (mucha gente reutiliza la de su correo). Limitación: si alguien borra los datos del navegador sin haber guardado su código, pierde esa identidad y su puntaje en las salas. El user pool usa el plan Essentials, con 10 000 usuarios activos al mes sin costo.
 
@@ -42,7 +42,7 @@ Cada escritura es una transacción con condición `version = leída`. Si dos acc
 
 **Temáticas como datos.** El Lambda incluye la carpeta `themes/` en su paquete y el sitio la publica en `/themes/`. Las temáticas nuevas se crean con `npm run generate:theme` (Bedrock, desde tu equipo) o a mano, y entran al repositorio como archivos.
 
-**Narración con caché.** `POST /api/narrate` busca `media/audio/<tema>/<carta>-<hash>.mp3` en S3. Solo si no existe llama a Polly (voz Mia, neural, es-MX) y guarda el MP3. Si el servicio falla, el navegador usa su propia voz.
+**Narración con caché.** `POST /api/narrate` busca `media/audio/<tema>/<carta>-<hash>.mp3` en S3. Solo si no existe llama a Polly con la voz y el motor que define la temática y guarda el MP3. Si el servicio falla, el navegador usa su propia voz.
 
 **Bedrock fuera del tiempo de ejecución.** El Lambda no invoca Bedrock. `scripts/generate-theme.mjs` lo usa una vez, con tus credenciales, para escribir `themes/<id>/theme.json`. La salida del modelo se limpia (sin HTML, longitudes máximas, validación de trivias) y se revisa antes del commit. Así el juego no depende de un modelo ni genera costo por uso.
 
@@ -69,5 +69,4 @@ Cada escritura es una transacción con condición `version = leída`. Si dos acc
 
 - Tiempo real por WebSocket.
 - Recuperar la identidad si se borra el navegador.
-- Imágenes generadas en el flujo web (el endpoint `phase: images` existe, la interfaz no lo usa).
-- Moderación de contenido generado más allá de la validación de formato.
+- Moderación del contenido que genera `generate:theme` más allá de la validación de formato.
