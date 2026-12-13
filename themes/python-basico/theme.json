@@ -1,0 +1,440 @@
+{
+  "id": "python-basico",
+  "name": "Lotería Python",
+  "description": "Palabras clave y conceptos básicos de Python con cantos y ejemplos de código.",
+  "language": "es-MX",
+  "voice": {
+    "polly": "Mia",
+    "alt": "Andres",
+    "engine": "neural",
+    "languageCode": "es-MX"
+  },
+  "roomNames": [
+    "Hola Mundo",
+    "Los Pythonistas",
+    "Serpiente Feliz",
+    "Ciclo Infinito",
+    "Indentación Perfecta",
+    "El Bug Escondido",
+    "Café y Código",
+    "Las Variables",
+    "Importa Amigos",
+    "Lista de Pendientes",
+    "Diccionario Vivo",
+    "Función Misteriosa",
+    "Cero Errores",
+    "Return al Futuro",
+    "Los Booleanos",
+    "Código Limpio",
+    "Sin Excepciones",
+    "La Clase Aparte",
+    "Print Party",
+    "Else Plan B"
+  ],
+  "levels": [
+    {
+      "id": "primeros-pasos",
+      "name": "Primeros pasos",
+      "cardIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        23
+      ]
+    },
+    {
+      "id": "completo",
+      "name": "Mazo completo (24 cartas)",
+      "cardIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": 1,
+      "name": "for",
+      "category": "Ciclos",
+      "image": "icons/py-for.svg",
+      "rhyme": "¡El que da vueltas contando de uno en uno, sin dejar a ninguno...!",
+      "desc": "Repite un bloque de código por cada elemento de una colección o de un rango."
+    },
+    {
+      "id": 2,
+      "name": "while",
+      "category": "Ciclos",
+      "image": "icons/py-while.svg",
+      "rhyme": "¡Mientras tengas ganas no pares de girar, y si la condición se acaba, ahí vas a parar...!",
+      "desc": "Repite un bloque de código mientras una condición siga siendo verdadera."
+    },
+    {
+      "id": 3,
+      "name": "if",
+      "category": "Condiciones",
+      "image": "icons/py-if.svg",
+      "rhyme": "¡Si llueve me quedo y si no, me voy a pasear...!",
+      "desc": "Ejecuta un bloque de código solo cuando una condición se cumple."
+    },
+    {
+      "id": 4,
+      "name": "else",
+      "category": "Condiciones",
+      "image": "icons/py-else.svg",
+      "rhyme": "¡Y si no se cumple lo que te dije, el plan B es el que sigue...!",
+      "desc": "Define lo que se ejecuta cuando la condición del bloque anterior no se cumple."
+    },
+    {
+      "id": 5,
+      "name": "def",
+      "category": "Funciones",
+      "image": "icons/py-def.svg",
+      "rhyme": "¡La receta que escribes una vez y repites cuando te la pidan...!",
+      "desc": "Crea una función: un bloque de código con nombre que puedes reutilizar."
+    },
+    {
+      "id": 6,
+      "name": "return",
+      "category": "Funciones",
+      "image": "icons/py-return.svg",
+      "rhyme": "¡Lo que te llevas de vuelta cuando la función terminó...!",
+      "desc": "Termina una función y devuelve un valor a quien la llamó."
+    },
+    {
+      "id": 7,
+      "name": "class",
+      "category": "Objetos",
+      "image": "icons/py-class.svg",
+      "rhyme": "¡El molde de galletas con el que sacas mil iguales...!",
+      "desc": "Define una clase: un molde para crear objetos con datos y comportamientos."
+    },
+    {
+      "id": 8,
+      "name": "import",
+      "category": "Módulos",
+      "image": "icons/py-import.svg",
+      "rhyme": "¡Pides prestadas las herramientas del vecino para no inventarlas otra vez...!",
+      "desc": "Trae a tu programa módulos y herramientas que otras personas ya escribieron."
+    },
+    {
+      "id": 9,
+      "name": "print",
+      "category": "Entrada y salida",
+      "image": "icons/py-print.svg",
+      "rhyme": "¡El que le canta a la pantalla lo que piensa la computadora...!",
+      "desc": "Muestra un texto o un valor en la pantalla."
+    },
+    {
+      "id": 10,
+      "name": "input",
+      "category": "Entrada y salida",
+      "image": "icons/py-input.svg",
+      "rhyme": "¡La que le pregunta a la gente y se queda esperando respuesta...!",
+      "desc": "Pide un dato a la persona usuaria y lo devuelve como texto."
+    },
+    {
+      "id": 11,
+      "name": "try",
+      "category": "Errores",
+      "image": "icons/py-try.svg",
+      "rhyme": "¡Atrévete a intentarlo, que si algo sale mal, ya lo atrapamos después...!",
+      "desc": "Abre un bloque donde intentas ejecutar código que podría fallar."
+    },
+    {
+      "id": 12,
+      "name": "except",
+      "category": "Errores",
+      "image": "icons/py-except.svg",
+      "rhyme": "¡Cuando algo sale mal, aquí se atrapa el error con mucho cuidado...!",
+      "desc": "Atrapa el error ocurrido en el bloque anterior para manejarlo sin que el programa se caiga."
+    },
+    {
+      "id": 13,
+      "name": "lambda",
+      "category": "Funciones",
+      "image": "icons/py-lambda.svg",
+      "rhyme": "¡La funcioncita sin nombre que cabe en un renglón...!",
+      "desc": "Crea una función pequeña y sin nombre en una sola línea."
+    },
+    {
+      "id": 14,
+      "name": "list",
+      "category": "Datos",
+      "image": "icons/py-list.svg",
+      "rhyme": "¡El tren con vagones donde caben muchas cosas y las puedes cambiar...!",
+      "desc": "Colección ordenada y modificable de elementos, escrita entre corchetes."
+    },
+    {
+      "id": 15,
+      "name": "dict",
+      "category": "Datos",
+      "image": "icons/py-dict.svg",
+      "rhyme": "¡El directorio donde buscas por nombre y encuentras el dato...!",
+      "desc": "Colección de pares clave y valor para buscar datos por su nombre."
+    },
+    {
+      "id": 16,
+      "name": "tuple",
+      "category": "Datos",
+      "image": "icons/py-tuple.svg",
+      "rhyme": "¡El paquete bien amarrado que ya nadie puede cambiar...!",
+      "desc": "Colección ordenada que no se puede modificar después de crearla."
+    },
+    {
+      "id": 17,
+      "name": "range",
+      "category": "Ciclos",
+      "image": "icons/py-range.svg",
+      "rhyme": "¡La que cuenta desde el cero hasta uno antes del final...!",
+      "desc": "Genera una secuencia de números, por ejemplo para repetir algo varias veces."
+    },
+    {
+      "id": 18,
+      "name": "len",
+      "category": "Datos",
+      "image": "icons/py-len.svg",
+      "rhyme": "¡El que cuenta cuántos hay sin sacar a nadie...!",
+      "desc": "Devuelve cuántos elementos o caracteres tiene una colección o un texto."
+    },
+    {
+      "id": 19,
+      "name": "break",
+      "category": "Ciclos",
+      "image": "icons/py-break.svg",
+      "rhyme": "¡Se acabó la fiesta: todos a su casa y se rompe el ciclo...!",
+      "desc": "Sale de un ciclo de inmediato, aunque aún falten repeticiones."
+    },
+    {
+      "id": 20,
+      "name": "continue",
+      "category": "Ciclos",
+      "image": "icons/py-continue.svg",
+      "rhyme": "¡Ese me lo salto y sigo con el siguiente...!",
+      "desc": "Salta a la siguiente repetición del ciclo sin terminar la actual."
+    },
+    {
+      "id": 21,
+      "name": "pass",
+      "category": "Bloques",
+      "image": "icons/py-pass.svg",
+      "rhyme": "¡El que se queda callado: no hace nada, pero guarda su lugar...!",
+      "desc": "No hace nada: sirve para dejar un bloque vacío sin que Python marque error."
+    },
+    {
+      "id": 22,
+      "name": "with",
+      "category": "Bloques",
+      "image": "icons/py-with.svg",
+      "rhyme": "¡Abres, usas y se cierra solito sin que lo pidas...!",
+      "desc": "Abre un recurso, como un archivo, y lo cierra solo al terminar el bloque."
+    },
+    {
+      "id": 23,
+      "name": "True",
+      "category": "Condiciones",
+      "image": "icons/py-true.svg",
+      "rhyme": "¡La verdad verdadera, la que siempre dice que sí...!",
+      "desc": "El valor lógico de lo verdadero."
+    },
+    {
+      "id": 24,
+      "name": "None",
+      "category": "Datos",
+      "image": "icons/py-none.svg",
+      "rhyme": "¡El vacío de verdad: no hay nada, ni siquiera un cero...!",
+      "desc": "Representa la ausencia de valor."
+    }
+  ],
+  "trivia": [
+    {
+      "q": "¿Qué palabra clave repite un bloque de código mientras una condición sea verdadera?",
+      "opts": [
+        "for",
+        "while",
+        "if",
+        "def"
+      ],
+      "correct": 1,
+      "exp": "while evalúa la condición antes de cada vuelta y se detiene cuando deja de cumplirse."
+    },
+    {
+      "q": "¿Cómo se muestra un texto en la pantalla en Python?",
+      "opts": [
+        "show(\"Hola\")",
+        "echo(\"Hola\")",
+        "print(\"Hola\")",
+        "write.screen(\"Hola\")"
+      ],
+      "correct": 2,
+      "exp": "print es la función que escribe en la pantalla."
+    },
+    {
+      "q": "¿Qué palabra clave sirve para definir una función?",
+      "opts": [
+        "func",
+        "function",
+        "fn",
+        "def"
+      ],
+      "correct": 3,
+      "exp": "def abre la definición de una función, seguida del nombre y los parámetros."
+    },
+    {
+      "q": "¿Qué palabra clave trae un módulo a tu programa?",
+      "opts": [
+        "import",
+        "include",
+        "using",
+        "require"
+      ],
+      "correct": 0,
+      "exp": "import carga módulos, como math, para usar lo que ofrecen."
+    },
+    {
+      "q": "¿Qué estructura de Python guarda pares de clave y valor?",
+      "opts": [
+        "list",
+        "dict",
+        "tuple",
+        "range"
+      ],
+      "correct": 1,
+      "exp": "Un diccionario busca el valor a partir de su clave."
+    },
+    {
+      "q": "¿Qué hace break dentro de un ciclo?",
+      "opts": [
+        "Salta a la siguiente repetición",
+        "Reinicia el ciclo desde cero",
+        "Termina el ciclo de inmediato",
+        "No hace nada"
+      ],
+      "correct": 2,
+      "exp": "break rompe el ciclo y el programa sigue con lo que viene después."
+    },
+    {
+      "q": "¿Qué hace continue dentro de un ciclo?",
+      "opts": [
+        "Termina el programa",
+        "Termina el ciclo",
+        "Repite la misma vuelta",
+        "Salta a la siguiente repetición"
+      ],
+      "correct": 3,
+      "exp": "continue se salta lo que falta de la vuelta actual."
+    },
+    {
+      "q": "¿Qué bloque se usa para atrapar errores?",
+      "opts": [
+        "try y except",
+        "if y else",
+        "for y while",
+        "def y return"
+      ],
+      "correct": 0,
+      "exp": "Lo que podría fallar va en try, y el manejo del error en except."
+    },
+    {
+      "q": "¿Qué devuelve len([10, 20, 30])?",
+      "opts": [
+        "30",
+        "3",
+        "2",
+        "60"
+      ],
+      "correct": 1,
+      "exp": "len cuenta los elementos: aquí hay tres."
+    },
+    {
+      "q": "¿Qué colección de Python no se puede modificar después de crearla?",
+      "opts": [
+        "list",
+        "dict",
+        "tuple",
+        "set"
+      ],
+      "correct": 2,
+      "exp": "Una tupla es inmutable: sus elementos no cambian."
+    },
+    {
+      "q": "¿Qué números produce range(3)?",
+      "opts": [
+        "1, 2 y 3",
+        "0, 1, 2 y 3",
+        "3, 2 y 1",
+        "0, 1 y 2"
+      ],
+      "correct": 3,
+      "exp": "range empieza en 0 y se detiene antes del número final."
+    },
+    {
+      "q": "¿Qué palabra clave devuelve un valor desde una función?",
+      "opts": [
+        "return",
+        "yield",
+        "give",
+        "send"
+      ],
+      "correct": 0,
+      "exp": "return termina la función y entrega el resultado a quien la llamó."
+    },
+    {
+      "q": "¿Con qué símbolo empieza un comentario en Python?",
+      "opts": [
+        "//",
+        "#",
+        "--",
+        "/*"
+      ],
+      "correct": 1,
+      "exp": "Todo lo que va después de # lo ignora el intérprete."
+    },
+    {
+      "q": "¿Qué palabra clave se usa para crear una clase?",
+      "opts": [
+        "object",
+        "new",
+        "class",
+        "struct"
+      ],
+      "correct": 2,
+      "exp": "class define el molde con el que se crean los objetos."
+    }
+  ]
+}

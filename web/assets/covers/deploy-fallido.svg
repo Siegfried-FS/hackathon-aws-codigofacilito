@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Deploy fallido: un pipeline con una etapa rota">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1f12"/><stop offset="1" stop-color="#150d09"/></linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6c453"/><stop offset="1" stop-color="#c1440e"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g opacity="0.12" fill="#e8a730">
+    <path d="M0 40l40 40-40 40zM80 0l40 40-40 40zM160 40l40 40-40 40zM240 0l40 40-40 40zM320 40l40 40-40 40zM400 0l40 40-40 40zM480 40l40 40-40 40z"/>
+  </g>
+  <g transform="translate(256 150)">
+    <circle r="82" fill="url(#sun)" opacity="0.95"/>
+    <path d="M-60 24a30 30 0 0 1 8-58 44 44 0 0 1 84-8 34 34 0 0 1 20 66z" fill="#fff4e0"/>
+    <path d="M-6 -30l-20 34h18l-8 30 30-40h-18l10-24z" fill="#c1440e"/>
+  </g>
+  <g transform="translate(36 300)" font-family="Arial, Helvetica, sans-serif" font-weight="900" text-anchor="middle">
+    <g fill="#5a8c4f" stroke="#7fd868" stroke-width="5"><rect width="62" height="62" rx="12"/><rect x="73" width="62" height="62" rx="12"/><rect x="146" width="62" height="62" rx="12"/></g>
+    <g fill="#a84535" stroke="#ff8a7a" stroke-width="5"><rect x="219" width="62" height="62" rx="12" transform="rotate(5 250 31)"/></g>
+    <g fill="#4a4038" stroke="#7a6a5c" stroke-width="5"><rect x="292" y="6" width="62" height="62" rx="12" transform="rotate(8 323 37)"/><rect x="365" y="10" width="62" height="62" rx="12" transform="rotate(12 396 41)"/></g>
+    <g fill="#fff" font-size="34"><text x="31" y="43">✓</text><text x="104" y="43">✓</text><text x="177" y="43">✓</text><text x="250" y="44" fill="#fff">✕</text></g>
+  </g>
+  <g transform="translate(86 404)">
+    <g fill="rgba(232,167,48,0.22)" stroke="#e8a730" stroke-width="4">
+      <rect width="48" height="58" rx="9"/><rect x="58" width="48" height="58" rx="9"/><rect x="116" width="48" height="58" rx="9"/><rect x="174" width="48" height="58" rx="9"/><rect x="232" width="48" height="58" rx="9"/><rect x="290" width="48" height="58" rx="9"/>
+    </g>
+    <g fill="#e8a730" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="34" text-anchor="middle">
+      <text x="24" y="42">L</text><text x="82" y="42" fill="none"> </text><text x="140" y="42">M</text><text x="256" y="42">D</text><text x="314" y="42" fill="none"> </text>
+    </g>
+  </g>
+</svg>

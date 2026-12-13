@@ -1,0 +1,9 @@
+node_modules/
+cdk.out/
+*.log
+.env
+.DS_Store
+dist/
+
+# Private notes (hackathon rules, not published)
+private/

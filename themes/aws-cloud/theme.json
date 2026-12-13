@@ -1,0 +1,1108 @@
+{
+  "id": "aws-cloud",
+  "name": "Lotería AWS Cloud",
+  "description": "56 servicios de AWS con rimas mexicanas. Aprende la nube jugando.",
+  "language": "es-MX",
+  "voice": {
+    "polly": "Mia",
+    "alt": "Andres",
+    "engine": "neural",
+    "languageCode": "es-MX"
+  },
+  "roomNames": [
+    "Chocolate caliente",
+    "Tutifruti",
+    "Tacos al pastor",
+    "Elote con chile",
+    "Chilaquiles verdes",
+    "Pan de muerto",
+    "Atole de la nube",
+    "Tamal en la nube",
+    "Mole de datos",
+    "Esquites",
+    "Churros cloud",
+    "Paleta de limón",
+    "Pozole digital",
+    "Guacamole",
+    "Quesadilla sin queso",
+    "Agua de jamaica",
+    "Concha con nata",
+    "Frijoles con todo",
+    "EC2",
+    "S3",
+    "Lambda",
+    "DynamoDB",
+    "Route 53",
+    "CloudFront",
+    "Los Lambdas",
+    "Familia VPC",
+    "Los Buckets",
+    "Equipo CloudWatch",
+    "Amplify Party",
+    "Polly quiere pan",
+    "Cognito ergo sum",
+    "Kinesis en tropel",
+    "Lightsail al viento",
+    "La sala Elástica",
+    "Beanstalk mágico",
+    "Fargate y furioso",
+    "Bucket de tacos",
+    "Los Serverless",
+    "Alta disponibilidad",
+    "Sin servidor, con sabor"
+  ],
+  "levels": [
+    {
+      "id": "cloud-practitioner",
+      "name": "Cloud Practitioner (principiantes)",
+      "cardIds": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        34,
+        35,
+        45,
+        46,
+        47,
+        49,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "id": "completo",
+      "name": "Mazo completo (56 cartas)",
+      "cardIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": 1,
+      "name": "Amazon EC2",
+      "category": "Compute",
+      "icon": "icons/Compute-EC2.svg",
+      "rhyme": "¡Súbete al servidor que se nos va el camión...!",
+      "desc": "Servidores virtuales en la nube que puedes encender, apagar y cambiar de tamaño cuando quieras."
+    },
+    {
+      "id": 2,
+      "name": "AWS Lambda",
+      "category": "Compute",
+      "icon": "icons/Compute-Lambda.svg",
+      "rhyme": "¡Trabaja por milisegundos y cobra como diputado...!",
+      "desc": "Ejecuta tu código sin administrar servidores y solo pagas por el tiempo que se ejecuta."
+    },
+    {
+      "id": 3,
+      "name": "AWS Elastic Beanstalk",
+      "category": "Compute",
+      "icon": "icons/Compute-Elastic-Beanstalk.svg",
+      "rhyme": "¡Siembras tu código en la milpa y sale solito el elote...!",
+      "desc": "Subes tu aplicación y AWS se encarga de crear los servidores, el balanceo y el escalado."
+    },
+    {
+      "id": 4,
+      "name": "Amazon Lightsail",
+      "category": "Compute",
+      "icon": "icons/Compute-Lightsail.svg",
+      "rhyme": "¡El faro facilito para que no se te hunda el barco...!",
+      "desc": "Servidores, almacenamiento y bases de datos sencillos con un precio mensual fácil de prever."
+    },
+    {
+      "id": 5,
+      "name": "AWS App Runner",
+      "category": "Compute",
+      "icon": "icons/Compute-App-Runner.svg",
+      "rhyme": "¡Corre más rápido que cuando te busca la cobranza...!",
+      "desc": "Publica una aplicación web o una API desde un contenedor o desde tu código, sin administrar infraestructura."
+    },
+    {
+      "id": 6,
+      "name": "Amazon ECS",
+      "category": "Containers",
+      "icon": "icons/Containers-Elastic-Container-Service.svg",
+      "rhyme": "¡Acomoda las cajas de chiles como en la central de abastos...!",
+      "desc": "Orquesta y ejecuta contenedores Docker con el sistema propio de AWS."
+    },
+    {
+      "id": 7,
+      "name": "Amazon EKS",
+      "category": "Containers",
+      "icon": "icons/Containers-Elastic-Kubernetes-Service.svg",
+      "rhyme": "¡El mero mero del timón con su sombrero de Kubernetes...!",
+      "desc": "Kubernetes administrado: AWS se encarga del plano de control del clúster."
+    },
+    {
+      "id": 8,
+      "name": "AWS Fargate",
+      "category": "Containers",
+      "icon": "icons/Containers-Fargate.svg",
+      "rhyme": "¡Sin servidor ni motor, no le cambias ni el aceite...!",
+      "desc": "Ejecuta contenedores sin tener que administrar los servidores donde corren."
+    },
+    {
+      "id": 9,
+      "name": "Amazon ECR",
+      "category": "Containers",
+      "icon": "icons/Containers-Elastic-Container-Registry.svg",
+      "rhyme": "¡El baúl de los recuerdos donde guardas las fotos del Docker...!",
+      "desc": "Registro privado donde guardas y versionas las imágenes de tus contenedores."
+    },
+    {
+      "id": 10,
+      "name": "Amazon S3",
+      "category": "Storage",
+      "icon": "icons/Storage-Simple-Storage-Service.svg",
+      "rhyme": "¡Guarda ahí el chisme para que no te lo cachen...!",
+      "desc": "Almacenamiento de objetos muy duradero y escalable, ideal para archivos, imágenes y copias."
+    },
+    {
+      "id": 11,
+      "name": "Amazon EBS",
+      "category": "Storage",
+      "icon": "icons/Storage-Elastic-Block-Store.svg",
+      "rhyme": "¡El disco duro rápido como caballo desbocado...!",
+      "desc": "Discos de bloques de alto rendimiento que se conectan a tus servidores virtuales."
+    },
+    {
+      "id": 12,
+      "name": "Amazon EFS",
+      "category": "Storage",
+      "icon": "icons/Storage-EFS.svg",
+      "rhyme": "¡Compartido entre los cuates como los tacos al pastor...!",
+      "desc": "Sistema de archivos compartido y elástico al que se conectan muchos servidores a la vez."
+    },
+    {
+      "id": 13,
+      "name": "Amazon S3 Glacier",
+      "category": "Storage",
+      "icon": "icons/Storage-Simple-Storage-Service-Glacier.svg",
+      "rhyme": "¡Más frío que el corazón de tu ex...!",
+      "desc": "Almacenamiento a muy bajo costo para archivar datos que casi nunca consultas."
+    },
+    {
+      "id": 14,
+      "name": "AWS Backup",
+      "category": "Storage",
+      "icon": "icons/Storage-Backup.svg",
+      "rhyme": "¡El amuleto de San Judas para que no se te borre el sistema...!",
+      "desc": "Centraliza y automatiza las copias de seguridad de varios servicios de AWS."
+    },
+    {
+      "id": 15,
+      "name": "Amazon DynamoDB",
+      "category": "Database",
+      "icon": "icons/Database-DynamoDB.svg",
+      "rhyme": "¡Más rápida que el chisme de la vecina...!",
+      "desc": "Base de datos NoSQL sin servidores con respuestas en milisegundos a cualquier escala."
+    },
+    {
+      "id": 16,
+      "name": "Amazon RDS",
+      "category": "Database",
+      "icon": "icons/Database-RDS.svg",
+      "rhyme": "¡Relacional y fiel, nunca te engaña con otra tabla...!",
+      "desc": "Bases de datos relacionales administradas como MySQL, PostgreSQL o SQL Server."
+    },
+    {
+      "id": 17,
+      "name": "Amazon Aurora",
+      "category": "Database",
+      "icon": "icons/Database-Aurora.svg",
+      "rhyme": "¡Amanece de buenas y responde las consultas en friega...!",
+      "desc": "Base de datos relacional compatible con MySQL y PostgreSQL, creada para la nube y de alto rendimiento."
+    },
+    {
+      "id": 18,
+      "name": "Amazon ElastiCache",
+      "category": "Database",
+      "icon": "icons/Database-ElastiCache.svg",
+      "rhyme": "¡Memoria relámpago que te saca del apuro en un ratito...!",
+      "desc": "Caché en memoria, como Redis o Memcached, para acelerar aplicaciones y bases de datos."
+    },
+    {
+      "id": 19,
+      "name": "Amazon DocumentDB",
+      "category": "Database",
+      "icon": "icons/Database-DocumentDB.svg",
+      "rhyme": "¡Los documentos bien empacados en su bolsita de plástico...!",
+      "desc": "Base de datos de documentos compatible con las herramientas de MongoDB."
+    },
+    {
+      "id": 20,
+      "name": "Amazon Neptune",
+      "category": "Database",
+      "icon": "icons/Database-Neptune.svg",
+      "rhyme": "¡Se mete en todas las redes como tía chismosa en Facebook...!",
+      "desc": "Base de datos de grafos para trabajar con redes de relaciones, como amistades o recomendaciones."
+    },
+    {
+      "id": 21,
+      "name": "AWS IAM",
+      "category": "Security",
+      "icon": "icons/Security-Identity-and-Access-Management.svg",
+      "rhyme": "¡Más estricto que la suegra cuando pides permiso...!",
+      "desc": "Controla quién puede entrar a tu cuenta de AWS y qué puede hacer con cada recurso."
+    },
+    {
+      "id": 22,
+      "name": "Amazon Cognito",
+      "category": "Security",
+      "icon": "icons/Security-Cognito.svg",
+      "rhyme": "¡El cadenero del antro que te pide la credencial antes de entrar...!",
+      "desc": "Registro e inicio de sesión de usuarios para tus aplicaciones web y móviles."
+    },
+    {
+      "id": 23,
+      "name": "AWS KMS",
+      "category": "Security",
+      "icon": "icons/Security-Key-Management-Service.svg",
+      "rhyme": "¡Cierra la puerta con tres candados y tira la llave al mar...!",
+      "desc": "Crea y administra las llaves que cifran tus datos."
+    },
+    {
+      "id": 24,
+      "name": "AWS Secrets Manager",
+      "category": "Security",
+      "icon": "icons/Security-Secrets-Manager.svg",
+      "rhyme": "¡El secreto de la receta familiar que nadie puede robar...!",
+      "desc": "Guarda y rota contraseñas, llaves de API y otros secretos para no escribirlos en el código."
+    },
+    {
+      "id": 25,
+      "name": "AWS WAF",
+      "category": "Security",
+      "icon": "icons/Security-WAF.svg",
+      "rhyme": "¡El guarura del baile que saca a los colados...!",
+      "desc": "Firewall para aplicaciones web: bloquea ataques comunes como la inyección SQL."
+    },
+    {
+      "id": 26,
+      "name": "Amazon GuardDuty",
+      "category": "Security",
+      "icon": "icons/Security-GuardDuty.svg",
+      "rhyme": "¡Vigila más que la vecina desde su ventana...!",
+      "desc": "Detecta actividad sospechosa analizando de forma continua los registros de tu cuenta."
+    },
+    {
+      "id": 27,
+      "name": "AWS Shield",
+      "category": "Security",
+      "icon": "icons/Security-Shield.svg",
+      "rhyme": "¡El escudo impenetrable contra la bola de colados...!",
+      "desc": "Protege tus aplicaciones contra ataques de denegación de servicio distribuida (DDoS)."
+    },
+    {
+      "id": 28,
+      "name": "Amazon VPC",
+      "category": "Networking",
+      "icon": "icons/Networking-Virtual-Private-Cloud.svg",
+      "rhyme": "¡El cerco del rancho donde nadie se te mete al terreno...!",
+      "desc": "Tu propia red privada y aislada dentro de AWS, con tus direcciones y reglas."
+    },
+    {
+      "id": 29,
+      "name": "Amazon CloudFront",
+      "category": "Networking",
+      "icon": "icons/Networking-CloudFront.svg",
+      "rhyme": "¡El repartidor en motito que te entrega la torta bien calientita...!",
+      "desc": "Red de distribución de contenido que entrega páginas y archivos rápido desde sitios cercanos a cada persona."
+    },
+    {
+      "id": 30,
+      "name": "Amazon Route 53",
+      "category": "Networking",
+      "icon": "icons/Networking-Route-53.svg",
+      "rhyme": "¡La brújula del camino para que no te pierdas en el cerro...!",
+      "desc": "Servicio de nombres de dominio (DNS): traduce nombres como ejemplo.com a direcciones IP."
+    },
+    {
+      "id": 31,
+      "name": "Elastic Load Balancing",
+      "category": "Networking",
+      "icon": "icons/Networking-Elastic-Load-Balancing.svg",
+      "rhyme": "¡Reparte la carga como el cargador de la central...!",
+      "desc": "Reparte el tráfico entrante entre varios servidores para que ninguno se sature."
+    },
+    {
+      "id": 32,
+      "name": "Amazon API Gateway",
+      "category": "App-Integration",
+      "icon": "icons/App-Integration-API-Gateway.svg",
+      "rhyme": "¡La puerta grande donde cobras la entrada al baile...!",
+      "desc": "Crea, publica y protege APIs que conectan tus aplicaciones con tus servicios."
+    },
+    {
+      "id": 33,
+      "name": "Amazon EventBridge",
+      "category": "App-Integration",
+      "icon": "icons/App-Integration-EventBridge.svg",
+      "rhyme": "¡El puente que une a los compadres en la fiesta...!",
+      "desc": "Bus de eventos sin servidores que conecta aplicaciones cuando algo sucede."
+    },
+    {
+      "id": 34,
+      "name": "Amazon SQS",
+      "category": "App-Integration",
+      "icon": "icons/App-Integration-Simple-Queue-Service.svg",
+      "rhyme": "¡Haz fila en las tortillas y no te me amontones...!",
+      "desc": "Colas de mensajes para que las partes de una aplicación trabajen a su ritmo sin depender unas de otras."
+    },
+    {
+      "id": 35,
+      "name": "Amazon SNS",
+      "category": "App-Integration",
+      "icon": "icons/App-Integration-Simple-Notification-Service.svg",
+      "rhyme": "¡El chismoso del pueblo que le avisa a medio mundo por altavoz...!",
+      "desc": "Envía un mensaje a muchos destinatarios a la vez: correos, SMS, colas o funciones."
+    },
+    {
+      "id": 36,
+      "name": "AWS Step Functions",
+      "category": "App-Integration",
+      "icon": "icons/App-Integration-Step-Functions.svg",
+      "rhyme": "¡Pasito a pasito como el baile del sonidero...!",
+      "desc": "Coordina varios pasos de un proceso como un flujo visual de estados."
+    },
+    {
+      "id": 37,
+      "name": "AWS AppSync",
+      "category": "App-Integration",
+      "icon": "icons/App-Integration-AppSync.svg",
+      "rhyme": "¡Sincroniza todo al toque como mariachi coordinado...!",
+      "desc": "Crea APIs GraphQL administradas que traen datos de varias fuentes."
+    },
+    {
+      "id": 38,
+      "name": "AWS CodeCommit",
+      "category": "DevTools",
+      "icon": "icons/DevTools-CodeCommit.svg",
+      "rhyme": "¡Echa tu código al costal y no le des delete a la fuerza...!",
+      "desc": "Repositorios de código Git privados y administrados."
+    },
+    {
+      "id": 39,
+      "name": "AWS CodeBuild",
+      "category": "DevTools",
+      "icon": "icons/DevTools-CodeBuild.svg",
+      "rhyme": "¡El albañil digital que te levanta la app sin descansar...!",
+      "desc": "Compila el código y ejecuta las pruebas sin que tengas que mantener servidores de compilación."
+    },
+    {
+      "id": 40,
+      "name": "AWS CodePipeline",
+      "category": "DevTools",
+      "icon": "icons/DevTools-CodePipeline.svg",
+      "rhyme": "¡La banda transportadora que te lleva directito a producción...!",
+      "desc": "Automatiza las etapas de entrega continua: de la fuente a la compilación, las pruebas y el despliegue."
+    },
+    {
+      "id": 41,
+      "name": "AWS CodeDeploy",
+      "category": "DevTools",
+      "icon": "icons/DevTools-CodeDeploy.svg",
+      "rhyme": "¡El cartero mañanero que entrega la carta sin despertar al perro...!",
+      "desc": "Automatiza el despliegue de nuevas versiones de tu aplicación en servidores o funciones."
+    },
+    {
+      "id": 42,
+      "name": "AWS Cloud9",
+      "category": "DevTools",
+      "icon": "icons/DevTools-Cloud9.svg",
+      "rhyme": "¡Programa en la hamaca y en la nube sin cargar laptop pesada...!",
+      "desc": "Entorno de desarrollo que se usa desde el navegador, con editor y terminal."
+    },
+    {
+      "id": 43,
+      "name": "AWS CDK",
+      "category": "DevTools",
+      "icon": "icons/DevTools-Cloud-Development-Kit.svg",
+      "rhyme": "¡Magia pura programando tu casa de block por block...!",
+      "desc": "Define tu infraestructura con lenguajes de programación como TypeScript o Python."
+    },
+    {
+      "id": 44,
+      "name": "AWS X-Ray",
+      "category": "DevTools",
+      "icon": "icons/DevTools-X-Ray.svg",
+      "rhyme": "¡Los rayos X del doctor que te detectan dónde te duele la app...!",
+      "desc": "Sigue una solicitud a través de varios servicios para encontrar errores y cuellos de botella."
+    },
+    {
+      "id": 45,
+      "name": "Amazon CloudWatch",
+      "category": "Management",
+      "icon": "icons/Management-CloudWatch.svg",
+      "rhyme": "¡El ojo de la suegra que todo lo monitorea sin pestañear...!",
+      "desc": "Recopila métricas y registros de tus recursos y dispara alarmas cuando algo se sale de lo normal."
+    },
+    {
+      "id": 46,
+      "name": "AWS CloudFormation",
+      "category": "Management",
+      "icon": "icons/Management-CloudFormation.svg",
+      "rhyme": "¡Construye la mansión con un solo molde de galletas...!",
+      "desc": "Crea y actualiza tu infraestructura a partir de plantillas, como infraestructura como código."
+    },
+    {
+      "id": 47,
+      "name": "AWS CloudTrail",
+      "category": "Management",
+      "icon": "icons/Management-CloudTrail.svg",
+      "rhyme": "¡Las huellas en la arena que descubren quién rompió el jarrito...!",
+      "desc": "Registra quién hizo qué, cuándo y desde dónde en tu cuenta, útil para auditorías."
+    },
+    {
+      "id": 48,
+      "name": "AWS Systems Manager",
+      "category": "Management",
+      "icon": "icons/Management-Systems-Manager.svg",
+      "rhyme": "¡El control remoto universal que arregla la consola desde la hamaca...!",
+      "desc": "Centro de operaciones para ver y administrar tus servidores: parches, comandos y parámetros."
+    },
+    {
+      "id": 49,
+      "name": "AWS Amplify",
+      "category": "Front-End",
+      "icon": "icons/Front-End-Amplify.svg",
+      "rhyme": "¡Arma la pachanga en tres clics y se te llena el baile...!",
+      "desc": "Construye y publica aplicaciones web y móviles, con despliegue automático desde Git."
+    },
+    {
+      "id": 50,
+      "name": "Amazon Athena",
+      "category": "Analytics",
+      "icon": "icons/Analytics-Athena.svg",
+      "rhyme": "¡La sabia de la colonia que encuentra la aguja en el pajar con puro SQL...!",
+      "desc": "Consulta archivos guardados en S3 usando SQL, sin servidores que administrar."
+    },
+    {
+      "id": 51,
+      "name": "Amazon Redshift",
+      "category": "Analytics",
+      "icon": "icons/Analytics-Redshift.svg",
+      "rhyme": "¡El granero gigante donde guardas cosechas de datos petabyte...!",
+      "desc": "Almacén de datos para analizar grandes volúmenes de información con consultas SQL."
+    },
+    {
+      "id": 52,
+      "name": "Amazon SageMaker",
+      "category": "Machine-Learning",
+      "icon": "icons/Machine-Learning-SageMaker.svg",
+      "rhyme": "¡El brujo del pueblo que predice el futuro con Inteligencia Artificial...!",
+      "desc": "Construye, entrena y despliega modelos de aprendizaje automático."
+    },
+    {
+      "id": 53,
+      "name": "AWS Budgets",
+      "category": "Billing",
+      "icon": "icons/Billing-Budgets.svg",
+      "rhyme": "¡La alarma del monedero antes de que te quedes sin para los tacos...!",
+      "desc": "Define cuánto quieres gastar y recibe alertas si te acercas o superas el monto."
+    },
+    {
+      "id": 54,
+      "name": "AWS Trusted Advisor",
+      "category": "Management",
+      "icon": "icons/Management-Trusted-Advisor.svg",
+      "rhyme": "¡El compadre consejero que te dice cómo ahorrar lana y cerrar candados...!",
+      "desc": "Revisa tu cuenta y recomienda mejoras en costos, seguridad, rendimiento y tolerancia a fallas."
+    },
+    {
+      "id": 55,
+      "name": "AWS Organizations",
+      "category": "Management",
+      "icon": "icons/Management-Organizations.svg",
+      "rhyme": "¡La jefa de familia que manda y pone orden en las cuentas de todos los chamacos...!",
+      "desc": "Administra de forma centralizada varias cuentas de AWS con reglas y facturación unificadas."
+    },
+    {
+      "id": 56,
+      "name": "AWS Artifact",
+      "category": "Security",
+      "icon": "icons/Security-Artifact.svg",
+      "rhyme": "¡El archivero de papeles y certificados para que el auditor no te regañe...!",
+      "desc": "Descarga bajo demanda informes de cumplimiento y certificaciones de AWS."
+    }
+  ],
+  "trivia": [
+    {
+      "q": "¿Qué servicio de AWS ofrece almacenamiento de objetos altamente escalable y duradero?",
+      "opts": [
+        "Amazon S3",
+        "Amazon EC2",
+        "Amazon DynamoDB",
+        "AWS Lambda"
+      ],
+      "correct": 0,
+      "exp": "Amazon S3 ofrece durabilidad del 99.999999999% para objetos en la nube."
+    },
+    {
+      "q": "¿Cuál de estos es el servicio Serverless para ejecutar código sin administrar servidores?",
+      "opts": [
+        "Amazon RDS",
+        "AWS Lambda",
+        "Amazon EBS",
+        "AWS CloudFront"
+      ],
+      "correct": 1,
+      "exp": "AWS Lambda ejecuta código en respuesta a eventos con escalado automático."
+    },
+    {
+      "q": "¿Qué servicio de AWS gestiona identidades, usuarios y políticas de control de acceso?",
+      "opts": [
+        "AWS IAM",
+        "Amazon VPC",
+        "AWS Shield",
+        "Amazon Route 53"
+      ],
+      "correct": 0,
+      "exp": "AWS IAM regula los permisos y acceso seguro a tus recursos en la nube."
+    },
+    {
+      "q": "¿Qué servicio NoSQL gestionado en AWS entrega latencia de milisegundos a cualquier escala?",
+      "opts": [
+        "Amazon Redshift",
+        "Amazon ElastiCache",
+        "Amazon DynamoDB",
+        "Amazon Aurora"
+      ],
+      "correct": 2,
+      "exp": "DynamoDB es una base de datos NoSQL ultrarrápida y totalmente gestionada."
+    },
+    {
+      "q": "¿Qué red de distribución de contenido (CDN) de AWS acelera el envío global de páginas y datos?",
+      "opts": [
+        "Amazon CloudFront",
+        "AWS Direct Connect",
+        "AWS Transit Gateway",
+        "Amazon Route 53"
+      ],
+      "correct": 0,
+      "exp": "CloudFront entrega contenido con baja latencia y alta velocidad mediante puntos de presencia."
+    },
+    {
+      "q": "¿Qué servicio de AWS permite definir Infraestructura como Código mediante plantillas JSON/YAML?",
+      "opts": [
+        "AWS CloudFormation",
+        "AWS Elastic Beanstalk",
+        "AWS OpsWorks",
+        "AWS CodePipeline"
+      ],
+      "correct": 0,
+      "exp": "AWS CloudFormation automatiza el aprovisionamiento de infraestructura mediante código."
+    },
+    {
+      "q": "¿Qué significa VPC en la nube de AWS?",
+      "opts": [
+        "Virtual Private Cloud",
+        "Very Fast Computer",
+        "Virtual Public Network",
+        "Variable Power Core"
+      ],
+      "correct": 0,
+      "exp": "Una VPC es tu red privada y aislada dentro de AWS, donde decides tus direcciones y reglas."
+    },
+    {
+      "q": "¿Qué servicio de AWS ofrece servidores virtuales (instancias) en la nube?",
+      "opts": [
+        "Amazon S3",
+        "Amazon EC2",
+        "Amazon SNS",
+        "AWS Shield"
+      ],
+      "correct": 1,
+      "exp": "Amazon EC2 te da capacidad de cómputo que puedes encender y apagar cuando quieras."
+    },
+    {
+      "q": "¿Qué servicio de AWS ofrece bases de datos relacionales administradas como MySQL o PostgreSQL?",
+      "opts": [
+        "Amazon CloudFront",
+        "AWS Lambda",
+        "Amazon RDS",
+        "Amazon Polly"
+      ],
+      "correct": 2,
+      "exp": "Amazon RDS se encarga de respaldos, parches y alta disponibilidad de la base de datos."
+    },
+    {
+      "q": "¿Qué servicio de AWS envía notificaciones a muchas personas o sistemas a la vez (publicación/suscripción)?",
+      "opts": [
+        "Amazon EBS",
+        "AWS IAM",
+        "Amazon VPC",
+        "Amazon SNS"
+      ],
+      "correct": 3,
+      "exp": "Amazon SNS publica un mensaje y lo reparte a todas las suscripciones."
+    },
+    {
+      "q": "¿Qué servicio de AWS ofrece colas de mensajes para desacoplar partes de una aplicación?",
+      "opts": [
+        "Amazon SQS",
+        "AWS Config",
+        "Amazon Route 53",
+        "AWS Backup"
+      ],
+      "correct": 0,
+      "exp": "Con Amazon SQS un componente deja mensajes y otro los procesa a su ritmo."
+    },
+    {
+      "q": "¿Qué servicio de AWS administra el DNS y el enrutamiento de nombres de dominio?",
+      "opts": [
+        "AWS Shield",
+        "Amazon Route 53",
+        "Amazon EFS",
+        "AWS Artifact"
+      ],
+      "correct": 1,
+      "exp": "Route 53 traduce nombres como ejemplo.com a direcciones IP."
+    },
+    {
+      "q": "¿Qué servicio de AWS registra las llamadas a la API y la actividad de una cuenta para auditoría?",
+      "opts": [
+        "Amazon Polly",
+        "Amazon SES",
+        "AWS CloudTrail",
+        "AWS Lambda"
+      ],
+      "correct": 2,
+      "exp": "CloudTrail guarda quién hizo qué, cuándo y desde dónde en tu cuenta."
+    },
+    {
+      "q": "¿Qué servicio de AWS recopila métricas y logs y permite crear alarmas?",
+      "opts": [
+        "AWS Snowball",
+        "Amazon Glacier",
+        "AWS Organizations",
+        "Amazon CloudWatch"
+      ],
+      "correct": 3,
+      "exp": "CloudWatch te avisa cuando algo se sale de lo normal."
+    },
+    {
+      "q": "¿Qué servicio de AWS ejecuta contenedores sin que administres los servidores?",
+      "opts": [
+        "AWS Fargate",
+        "Amazon EBS",
+        "AWS Direct Connect",
+        "Amazon Macie"
+      ],
+      "correct": 0,
+      "exp": "Con Fargate defines el contenedor y AWS se ocupa de la infraestructura."
+    },
+    {
+      "q": "¿Qué servicio de AWS ofrece Kubernetes administrado?",
+      "opts": [
+        "Amazon SQS",
+        "Amazon EKS",
+        "AWS Glue",
+        "Amazon Rekognition"
+      ],
+      "correct": 1,
+      "exp": "EKS es el servicio de Kubernetes de AWS."
+    },
+    {
+      "q": "¿Qué servicio de AWS guarda y rota secretos como contraseñas y llaves de API?",
+      "opts": [
+        "Amazon Athena",
+        "AWS CodeBuild",
+        "AWS Secrets Manager",
+        "Amazon Lightsail"
+      ],
+      "correct": 2,
+      "exp": "Secrets Manager evita dejar contraseñas escritas en el código."
+    },
+    {
+      "q": "¿Qué servicio de AWS ayuda a visualizar y analizar tus costos y uso?",
+      "opts": [
+        "AWS Fargate",
+        "Amazon Inspector",
+        "AWS Snowcone",
+        "AWS Cost Explorer"
+      ],
+      "correct": 3,
+      "exp": "Cost Explorer muestra en qué se va tu gasto, con gráficas por servicio."
+    },
+    {
+      "q": "¿Qué servicio de AWS gestiona registro e inicio de sesión de usuarios de aplicaciones web y móviles?",
+      "opts": [
+        "Amazon Cognito",
+        "Amazon Kinesis",
+        "AWS Batch",
+        "Amazon Redshift"
+      ],
+      "correct": 0,
+      "exp": "Cognito maneja usuarios, contraseñas y tokens para tu app."
+    },
+    {
+      "q": "¿Qué servicio de AWS crea y publica APIs HTTP para tus aplicaciones?",
+      "opts": [
+        "Amazon Neptune",
+        "Amazon API Gateway",
+        "AWS Backup",
+        "Amazon EFS"
+      ],
+      "correct": 1,
+      "exp": "API Gateway recibe las solicitudes y las manda a Lambda u otros servicios."
+    },
+    {
+      "q": "¿Qué servicio de AWS convierte texto en voz?",
+      "opts": [
+        "Amazon Textract",
+        "Amazon Translate",
+        "Amazon Polly",
+        "Amazon Comprehend"
+      ],
+      "correct": 2,
+      "exp": "Polly lee texto en voz natural, como la narración de esta Lotería."
+    },
+    {
+      "q": "¿Qué servicio de AWS coordina pasos de un flujo de trabajo con máquinas de estado?",
+      "opts": [
+        "Amazon Inspector",
+        "AWS Shield",
+        "Amazon MQ",
+        "AWS Step Functions"
+      ],
+      "correct": 3,
+      "exp": "Step Functions une varias funciones y servicios en un flujo visual."
+    },
+    {
+      "q": "¿Qué servicio de AWS publica aplicaciones web conectándose a un repositorio de Git?",
+      "opts": [
+        "AWS Amplify",
+        "AWS Snowmobile",
+        "Amazon Glacier",
+        "AWS Artifact"
+      ],
+      "correct": 0,
+      "exp": "Amplify Hosting construye y publica tu sitio cada vez que haces push."
+    },
+    {
+      "q": "¿Qué es una Región de AWS?",
+      "opts": [
+        "Un solo centro de datos en un edificio",
+        "Una ubicación geográfica con varias zonas de disponibilidad",
+        "Una cuenta de facturación",
+        "Un tipo de instancia"
+      ],
+      "correct": 1,
+      "exp": "Cada Región tiene varias zonas de disponibilidad aisladas entre sí."
+    },
+    {
+      "q": "¿Qué servicio de AWS ofrece un sistema de archivos compartido (NFS) para varias instancias?",
+      "opts": [
+        "Amazon S3 Glacier",
+        "AWS Snowball",
+        "Amazon EFS",
+        "Amazon Redshift"
+      ],
+      "correct": 2,
+      "exp": "Amazon EFS crece y se encoge solo y se puede montar en muchas instancias."
+    },
+    {
+      "q": "En el modelo de responsabilidad compartida, ¿de qué se encarga AWS?",
+      "opts": [
+        "De las contraseñas y permisos de tus usuarios",
+        "De cifrar los datos que tú subes",
+        "De configurar tus grupos de seguridad",
+        "De la seguridad DE la nube: centros de datos, hardware y red"
+      ],
+      "correct": 3,
+      "exp": "AWS protege la infraestructura; tú proteges lo que pones en ella."
+    },
+    {
+      "q": "¿Qué servicio de AWS crea y controla las llaves de cifrado?",
+      "opts": [
+        "AWS Artifact",
+        "Amazon Route 53",
+        "AWS KMS",
+        "AWS Config"
+      ],
+      "correct": 2,
+      "exp": "KMS administra las llaves con las que se cifran tus datos."
+    },
+    {
+      "q": "¿Qué servicio de AWS ayuda a bloquear ataques web comunes, como la inyección SQL?",
+      "opts": [
+        "Amazon EFS",
+        "AWS Backup",
+        "Amazon SQS",
+        "AWS WAF"
+      ],
+      "correct": 3,
+      "exp": "AWS WAF filtra el tráfico web con reglas que tú defines."
+    },
+    {
+      "q": "¿Qué servicio de AWS detecta amenazas analizando de forma continua la actividad de tu cuenta?",
+      "opts": [
+        "Amazon GuardDuty",
+        "AWS Budgets",
+        "Amazon Polly",
+        "AWS CodeBuild"
+      ],
+      "correct": 0,
+      "exp": "GuardDuty avisa cuando ve comportamientos sospechosos."
+    },
+    {
+      "q": "¿Qué servicio de AWS ofrece caché en memoria (por ejemplo Redis) para acelerar aplicaciones?",
+      "opts": [
+        "Amazon Glacier",
+        "Amazon ElastiCache",
+        "AWS Snowball",
+        "Amazon Neptune"
+      ],
+      "correct": 1,
+      "exp": "ElastiCache guarda datos en memoria para responder en microsegundos."
+    },
+    {
+      "q": "¿Qué base de datos de AWS está pensada para datos de grafos, como redes de relaciones?",
+      "opts": [
+        "Amazon Redshift",
+        "Amazon DynamoDB",
+        "Amazon Neptune",
+        "Amazon ElastiCache"
+      ],
+      "correct": 2,
+      "exp": "Neptune es la base de datos de grafos administrada de AWS."
+    },
+    {
+      "q": "¿Qué servicio de AWS conecta aplicaciones mediante eventos, con un bus sin servidores?",
+      "opts": [
+        "AWS Direct Connect",
+        "Amazon EBS",
+        "AWS Shield",
+        "Amazon EventBridge"
+      ],
+      "correct": 3,
+      "exp": "EventBridge enruta eventos de tus aplicaciones y de servicios de AWS."
+    },
+    {
+      "q": "¿Qué servicio de AWS rastrea solicitudes entre varios servicios para hallar cuellos de botella?",
+      "opts": [
+        "AWS X-Ray",
+        "AWS Config",
+        "Amazon Inspector",
+        "Amazon Lightsail"
+      ],
+      "correct": 0,
+      "exp": "X-Ray dibuja el recorrido de cada solicitud por tu aplicación."
+    },
+    {
+      "q": "¿Qué servicio de AWS sirve para construir, entrenar y desplegar modelos de aprendizaje automático?",
+      "opts": [
+        "Amazon CloudFront",
+        "Amazon SageMaker",
+        "AWS CodeDeploy",
+        "Amazon Route 53"
+      ],
+      "correct": 1,
+      "exp": "SageMaker reúne las herramientas para todo el ciclo de un modelo."
+    },
+    {
+      "q": "¿Qué servicio de AWS permite consultar archivos de S3 con SQL, sin administrar servidores?",
+      "opts": [
+        "Amazon RDS",
+        "Amazon EC2",
+        "Amazon Athena",
+        "AWS Snowball"
+      ],
+      "correct": 2,
+      "exp": "Con Athena pagas por consulta y no mueves los datos de S3."
+    },
+    {
+      "q": "¿Qué servicio de AWS está pensado para archivar datos a muy bajo costo?",
+      "opts": [
+        "Amazon EBS",
+        "Amazon EFS",
+        "Amazon ElastiCache",
+        "Amazon S3 Glacier"
+      ],
+      "correct": 3,
+      "exp": "Glacier guarda datos que casi nunca consultas por mucho menos dinero."
+    },
+    {
+      "q": "¿Qué servicio de AWS automatiza las etapas de entrega continua (compilar, probar y desplegar)?",
+      "opts": [
+        "AWS CodePipeline",
+        "AWS Artifact",
+        "Amazon Inspector",
+        "AWS Organizations"
+      ],
+      "correct": 0,
+      "exp": "CodePipeline une las etapas de tu flujo de entrega continua."
+    },
+    {
+      "q": "¿Qué servicio de AWS administra varias cuentas de forma centralizada?",
+      "opts": [
+        "AWS Artifact",
+        "AWS Organizations",
+        "Amazon Cognito",
+        "AWS Budgets"
+      ],
+      "correct": 1,
+      "exp": "Organizations agrupa cuentas y les aplica reglas y facturación común."
+    },
+    {
+      "q": "¿Qué servicio de AWS te avisa cuando tu gasto supera un monto que definiste?",
+      "opts": [
+        "AWS Config",
+        "Amazon Inspector",
+        "AWS Budgets",
+        "AWS CloudTrail"
+      ],
+      "correct": 2,
+      "exp": "Budgets envía alertas cuando el gasto real o previsto pasa tu límite."
+    },
+    {
+      "q": "¿Dónde descargas informes de cumplimiento y certificaciones de AWS bajo demanda?",
+      "opts": [
+        "AWS Trusted Advisor",
+        "AWS Organizations",
+        "AWS CodeCommit",
+        "AWS Artifact"
+      ],
+      "correct": 3,
+      "exp": "Artifact reúne los documentos de seguridad y cumplimiento de AWS."
+    },
+    {
+      "q": "¿Qué significa elasticidad en la nube?",
+      "opts": [
+        "Aumentar o reducir recursos según la demanda",
+        "Comprar servidores para el pico máximo del año",
+        "Guardar copias de los datos en dos países",
+        "Pagar por adelantado todo el año"
+      ],
+      "correct": 0,
+      "exp": "Con elasticidad usas más recursos cuando hay mucha demanda y menos cuando baja."
+    },
+    {
+      "q": "¿Qué es una zona de disponibilidad de AWS?",
+      "opts": [
+        "Un tipo de instancia de EC2",
+        "Uno o más centros de datos aislados dentro de una Región",
+        "Una cuenta de facturación",
+        "Una red privada virtual"
+      ],
+      "correct": 1,
+      "exp": "Repartir tu aplicación en varias zonas la protege si una falla."
+    },
+    {
+      "q": "¿Cuál es una ventaja de la nube frente a un centro de datos propio?",
+      "opts": [
+        "Debes comprar todo el hardware por adelantado",
+        "AWS administra tus aplicaciones y tus datos por ti",
+        "Pagas por lo que usas y escalas en minutos",
+        "Solo puedes usar un servidor a la vez"
+      ],
+      "correct": 2,
+      "exp": "No necesitas una inversión grande inicial ni predecir la capacidad exacta."
+    },
+    {
+      "q": "¿Qué servicio de AWS guarda las imágenes de tus contenedores?",
+      "opts": [
+        "Amazon EBS",
+        "AWS Backup",
+        "Amazon EFS",
+        "Amazon ECR"
+      ],
+      "correct": 3,
+      "exp": "ECR es el registro privado de imágenes de contenedor de AWS."
+    }
+  ],
+  "challenges": [
+    "Dile un cumplido tecnológico al desarrollador más cercano.",
+    "Menciona en voz alta 3 servicios Serverless de AWS en menos de 5 segundos.",
+    "Da un aplauso por el trabajo en equipo de la comunidad.",
+    "Explica en una sola frase qué es una función Lambda.",
+    "Comparte tu lenguaje de programación favorito y por qué te apasiona.",
+    "Cuenta en 20 segundos cómo usarías la nube para ayudar a tu escuela o colonia.",
+    "Busca a alguien que no conozcas y pregúntale qué quiere aprender este año."
+  ],
+  "translations": {
+    "en": "aws-cloud-en"
+  }
+}

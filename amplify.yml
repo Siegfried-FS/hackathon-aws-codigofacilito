@@ -1,0 +1,30 @@
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        # The site is static ES modules: copy it, add the themes and write the runtime config from Amplify env vars (set by CDK).
+        - mkdir -p dist && cp -r web/. dist/ && cp -r themes dist/themes
+        - node -e "require('fs').writeFileSync('dist/config.json', JSON.stringify({region:process.env.ARCADE_REGION,userPoolClientId:process.env.ARCADE_CLIENT_ID,apiBase:process.env.ARCADE_API_BASE,mediaBase:process.env.ARCADE_MEDIA_BASE}))"
+        - test -n "$ARCADE_API_BASE" || (echo "Missing ARCADE_* env vars. Deploy the CDK stack first." && exit 1)
+  artifacts:
+    baseDirectory: dist
+    files:
+      - '**/*'
+  customHeaders:
+    - pattern: '**/*'
+      headers:
+        - key: Strict-Transport-Security
+          value: max-age=31536000; includeSubDomains
+        - key: X-Content-Type-Options
+          value: nosniff
+        - key: X-Frame-Options
+          value: DENY
+        - key: Referrer-Policy
+          value: strict-origin-when-cross-origin
+        - key: Content-Security-Policy
+          value: "default-src 'self'; img-src 'self' data:; media-src 'self' https://*.cloudfront.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://*.execute-api.us-east-1.amazonaws.com https://cognito-idp.us-east-1.amazonaws.com; base-uri 'none'; form-action 'none'"
+    - pattern: 'config.json'
+      headers:
+        - key: Cache-Control
+          value: no-cache

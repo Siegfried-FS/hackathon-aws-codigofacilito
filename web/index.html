@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es" data-theme="naranja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arcade Cloud: los juegos de tu infancia, ahora en la nube</title>
+  <meta name="description" content="Cuatro juegos web multijugador para aprender AWS jugando: Lotería, Pirinola, Papalote y Deploy fallido, en salas privadas con marcador, niveles y narración con voz.">
+  <meta name="theme-color" content="#161010">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <script src="/js/theme-init.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Saltar al contenido</a>
+  <div class="bg-papel-picado" aria-hidden="true"></div>
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="navbar-container">
+      <a href="#/" class="navbar-brand" aria-label="Arcade Cloud, inicio">
+        <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-cloud"></i></span>
+        <span class="navbar-title" translate="no">Arcade Cloud</span>
+      </a>
+      <ul class="navbar-links" id="nav-links">
+        <li><a href="#/" class="nav-link" data-nav="home">Juegos</a></li>
+        <li><a href="#/acerca" class="nav-link" data-nav="about">Acerca de</a></li>
+        <li><button class="nav-link btn-lang" type="button" data-lang-toggle>EN</button></li>
+        <li><button class="nav-link btn-theme" id="btn-theme" type="button" title="Cambiar paleta" aria-label="Cambiar paleta de colores"><i class="fa-solid fa-palette"></i></button></li>
+      </ul>
+      <button class="navbar-hamburger" id="btn-hamburger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="hamburger-bar"></span><span class="hamburger-bar"></span><span class="hamburger-bar"></span>
+      </button>
+    </div>
+    <div class="navbar-mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a href="#/" class="mobile-link"><i class="fa-solid fa-gamepad"></i> Juegos</a>
+      <a href="#/acerca" class="mobile-link"><i class="fa-solid fa-people-group"></i> Acerca de</a>
+      <button class="mobile-link btn-lang" type="button" data-lang-toggle>EN</button>
+      <button class="mobile-link btn-theme" id="btn-theme-mobile" type="button"><i class="fa-solid fa-palette"></i> Cambiar paleta</button>
+    </div>
+  </nav>
+  <main id="app" tabindex="-1"><p class="loading"><i class="fa-solid fa-spinner fa-spin"></i> Cargando…</p></main>
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-text"><strong>Arcade Cloud</strong> · Proyecto participante del Hackathon AWS de Código Facilito.</p>
+      <p class="footer-copy">Código abierto, licencia MIT © 2026 · <a href="https://github.com/Siegfried-FS/hackathon-aws-codigofacilito" rel="noopener" target="_blank"><i class="fa-brands fa-github"></i> Repositorio</a> · Íconos de servicios: AWS Architecture Icons</p>
+    </div>
+  </footer>
+  <div id="toast" class="ac-toast" role="status" aria-live="polite"></div>
+  <audio id="narrator" preload="none"></audio>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
