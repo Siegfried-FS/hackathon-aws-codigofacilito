@@ -84,6 +84,8 @@ npm test
 npm run dev       # http://localhost:8080 con un almacén en memoria
 ```
 
+`npm test` corre 58 pruebas (Vitest) sobre el motor, que es puro y recibe el azar como parámetro. Revisan las reglas de los 4 juegos y que el servidor rechace una Lotería falsa. También comprueban que la vista de cada jugador no incluya el mazo, los tableros ajenos ni la palabra de Deploy fallido, que los apodos no puedan meter marcado y que cada temática tenga cartas suficientes para un tablero de 4x4.
+
 ## Desplegar en tu cuenta
 
 Requisitos: cuenta de AWS, Node.js 22, AWS CLI con credenciales y un fork de este repositorio.
