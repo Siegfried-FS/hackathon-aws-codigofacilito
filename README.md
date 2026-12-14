@@ -32,6 +32,7 @@ Proyecto del *Hackathon AWS desde Cero* de Código Facilito (11 al 14 de diciemb
 Aprender AWS repitiendo una lista aburre. Aquí cada servicio es una carta, una trivia o una palabra por adivinar dentro de juegos tradicionales mexicanos. Cada carta de la Lotería se canta con una frase y su nombre, por ejemplo "¡Más rápida que el chisme de la vecina! Amazon DynamoDB", y al oírla varias veces el servicio se vuelve familiar. Es para aulas, talleres y grupos de estudio, y cada persona juega en español o inglés en la misma sala.
 
 **Misión:** que aprender la nube se sienta como jugar con los amigos, con risas, con turnos y con la voz que canta cada carta.
+
 **Visión:** un arcade abierto donde cada comunidad pone sus temas, sus idiomas y los juegos tradicionales de su país.
 
 ## Cómo se juega
@@ -68,7 +69,11 @@ Aprender AWS repitiendo una lista aburre. Aquí cada servicio es una carta, una 
 | **Amazon Polly** | Canta las cartas de la Lotería con voz natural. |
 | **AWS CDK** | Define toda la infraestructura como código. |
 
-Amazon Bedrock redacta temáticas nuevas con `npm run generate:theme`, fuera del juego. La temática **Sistema solar** salió de ahí con Amazon Nova Lite y una persona la revisó antes de publicarla. Se puede jugar en la demo: elige "Lotería Solar" al crear la sala. El registro y los errores corregidos están en [docs/evidencia/BEDROCK.md](docs/evidencia/BEDROCK.md). Costo del 11 al 14 de diciembre: el juego usó **0.25 USD** (casi todo minutos de build de Amplify; las partidas, menos de 2 centavos) y los créditos de AWS lo cubrieron, así que se pagaron $0.00. Arquitectura y desglose en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) y [docs/FINOPS.md](docs/FINOPS.md).
+Amazon Bedrock redacta temáticas nuevas con `npm run generate:theme`, fuera del juego. La temática **Sistema solar** salió de ahí con Amazon Nova Lite y una persona la revisó antes de publicarla. Se puede jugar en la demo: elige "Lotería Solar" al crear la sala. El registro y los errores corregidos están en [docs/evidencia/BEDROCK.md](docs/evidencia/BEDROCK.md).
+
+## Costo
+
+Del 11 al 14 de diciembre el juego usó **0.25 USD**, casi todo en minutos de build de Amplify. Las partidas costaron menos de 2 centavos. Los créditos de AWS cubrieron el uso, así que se pagaron $0.00. Sin jugadores no queda nada encendido. Desglose en [docs/FINOPS.md](docs/FINOPS.md) y arquitectura en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Seguridad
 
@@ -119,9 +124,11 @@ Una temática es un archivo `themes/<id>/theme.json`. Copia `themes/python-basic
 infra/      CDK (TypeScript)
 backend/    Lambda: motor de juego, handler, Polly, pruebas
 web/        Frontend en ES modules, sin compilación
-themes/     Contenido de juego como datos
-docs/       Arquitectura, FinOps, guion del video
-.kiro/      Specs y steering de Kiro
+themes/     Contenido de juego como datos (4 temáticas)
+scripts/    Servidor local, generador con Bedrock, prueba contra producción
+docs/       Arquitectura, FinOps, pruebas, evidencia de Bedrock, guion del video
+.kiro/      Steering, specs, agente y hooks de Kiro
+.github/    CI: pruebas, typecheck y synth en cada push
 ```
 
 ## Lo que sigue
