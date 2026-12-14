@@ -36,7 +36,7 @@ const EN = {
   'Cambiar paleta de colores': 'Change color palette',
   'Menú': 'Menu',
   'Cargando…': 'Loading…',
-  '· Proyecto participante del Hackathon AWS de Código Facilito.': '· Entry in the Código Facilito AWS Hackathon.',
+  '· Proyecto participante del Hackathon AWS desde Cero de Código Facilito.': '· Entry in the Código Facilito AWS desde Cero Hackathon.',
   'Código abierto, licencia MIT © 2026 ·': 'Open source, MIT license © 2026 ·',
   'Repositorio': 'Repository',
   '· Íconos de servicios: AWS Architecture Icons': '· Service icons: AWS Architecture Icons',
@@ -55,7 +55,7 @@ const EN = {
   'Cerrar': 'Close',
 
   // ---- home
-  'Hackathon AWS · Código Facilito': 'AWS Hackathon · Código Facilito',
+  'Hackathon AWS desde Cero · Código Facilito': 'AWS desde Cero Hackathon · Código Facilito',
   'Los juegos de tu infancia,': 'The games we grew up with,',
   'ahora en la nube': 'now in the cloud',
   'Lotería, Pirinola, Papalote y Deploy fallido para aprender los servicios de AWS jugando, en salas privadas de hasta 16 personas con marcador, niveles y narración con voz.':
@@ -323,7 +323,7 @@ const EN = {
   '¡Haz clic o presiona ESPACIO para dar un jalón de cuerda!': 'Click or press SPACE to tug the string!',
   '¡CORRIENTE TÉRMICA AWS REGISTRADA!': 'AWS THERMAL CURRENT DETECTED!',
   'Pregunta Cloud...': 'Cloud question...',
-  '¡UPSS... SE ENREDÓ EL PAPALOTE!': 'OOPS... THE KITE GOT TANGLED!',
+  '¡UPS! SE ENREDÓ EL PAPALOTE': 'OOPS! THE KITE GOT TANGLED',
   'El viento hizo tambalear la cuerda.': 'The wind shook the string.',
   'OBSTÁCULOS ESQUIVADOS': 'OBSTACLES DODGED',
   'ÍCONOS AWS': 'AWS ICONS',

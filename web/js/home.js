@@ -130,7 +130,7 @@ export async function renderHome(root) {
 
   root.replaceChildren(
     h('section', { class: 'hero' }, h('div', { class: 'hero-inner' },
-      h('p', { class: 'hero-eyebrow' }, fa('trophy'), ' Hackathon AWS · Código Facilito'),
+      h('p', { class: 'hero-eyebrow' }, fa('trophy'), ' Hackathon AWS desde Cero · Código Facilito'),
       h('h1', { class: 'hero-title' }, 'Los juegos de tu infancia,', h('br'), h('span', { class: 'hero-highlight' }, 'ahora en la nube')),
       h('p', { class: 'hero-desc' }, 'Lotería, Pirinola, Papalote y Deploy fallido para aprender los servicios de AWS jugando, en salas privadas de hasta 16 personas con marcador, niveles y narración con voz.'),
       h('div', { class: 'row center' },

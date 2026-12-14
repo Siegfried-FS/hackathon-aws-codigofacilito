@@ -197,7 +197,7 @@ const PapaloteGame = (function () {
           <!-- Overlay Modal Game Over -->
           <div id="papalote-gameover-overlay" style="display: none; position: absolute; inset: 0; background: rgba(5, 8, 17, 0.88); backdrop-filter: blur(6px); flex-direction: column; align-items: center; justify-content: center; z-index: 10; padding: 20px; text-align: center;">
             <div style="font-size: 3rem; margin-bottom: 6px; animation: bounce 1s infinite alternate;"><i class="fa-solid fa-wind"></i></div>
-            <h2 style="color: var(--pink-neon); font-size: 1.8rem; font-weight: 800; margin-bottom: 4px; text-shadow: 0 0 12px var(--pink-neon);">¡UPSS... SE ENREDÓ EL PAPALOTE!</h2>
+            <h2 style="color: var(--pink-neon); font-size: 1.8rem; font-weight: 800; margin-bottom: 4px; text-shadow: 0 0 12px var(--pink-neon);">¡UPS! SE ENREDÓ EL PAPALOTE</h2>
             <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 16px;">El viento hizo tambalear la cuerda.</p>
 
             <div style="display: flex; gap: 20px; margin-bottom: 20px; background: rgba(255, 255, 255, 0.05); padding: 12px 24px; border-radius: 12px; border: 1px solid var(--border-glass);">
