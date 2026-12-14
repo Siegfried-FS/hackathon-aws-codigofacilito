@@ -162,6 +162,23 @@ check('un vuelo real suma al marcador', fly.status === 200 && me?.kiteBest === 4
 const flood = await act(A, { type: 'papalote-score', score: 400 });
 check('repetir el envío al instante se rechaza', flood.status >= 400 && flood.status < 500, `HTTP ${flood.status}`);
 
+// ---------------------------------------------------------------- 10. theme made with Bedrock
+step('Temática con Bedrock');
+const ss = await call('/themes/sistema-solar');
+check('la API sirve la temática Sistema solar', ss.status === 200 && ss.data.cards?.length === 24, `${ss.data.cards?.length} cartas, ${ss.data.trivia?.length} trivias`);
+const art = ss.data.cards?.[6]?.image ? await fetch(`${SITE}/${ss.data.assetBase}${ss.data.cards[6].image}`) : null;
+check('el sitio sirve sus ilustraciones', art?.status === 200 && /svg/.test(art.headers.get('content-type') ?? ''), art?.headers.get('content-type'));
+const r2 = await call('/rooms', { method: 'POST', token: A.token, body: { nick: 'Astrónoma', themeId: 'sistema-solar' } });
+const c2 = r2.data.code;
+await call(`/rooms/${c2}/action`, { method: 'POST', token: A.token, body: { type: 'set-game', game: 'loteria' } });
+const st2 = await call(`/rooms/${c2}/action`, { method: 'POST', token: A.token, body: { type: 'start-round' } });
+check('se juega Lotería con esa temática', r2.status === 201 && st2.data.me?.board?.length === 16, `sala ${c2}`);
+const dr2 = await call(`/rooms/${c2}/action`, { method: 'POST', token: A.token, body: { type: 'draw' } });
+const nar2 = await call('/narrate', { method: 'POST', token: A.token, body: { themeId: 'sistema-solar', cardId: dr2.data.loteria?.current } });
+const mp2 = nar2.data.url ? await fetch(`${cfg.mediaBase}${nar2.data.url}`) : null;
+const nm = ss.data.cards?.find((c) => c.id === dr2.data.loteria?.current)?.name;
+check('Polly canta una carta de esa temática', mp2?.status === 200, `${nm}: ${nar2.data.url}`);
+
 // ---------------------------------------------------------------- report
 const pass = results.filter((r) => r.ok).length;
 console.log(`\n${pass}/${results.length} pasan · sala ${code}`);

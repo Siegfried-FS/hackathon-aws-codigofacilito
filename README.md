@@ -63,7 +63,7 @@ Aprender AWS repitiendo una lista aburre. Aquí cada servicio es una carta, una 
 | **Amazon Polly** | Canta las cartas de la Lotería con voz natural. |
 | **AWS CDK** | Define toda la infraestructura como código. |
 
-Amazon Bedrock redacta temáticas nuevas con `npm run generate:theme`, fuera del juego. La temática **Sistema solar** salió de ahí con Amazon Nova Lite y una persona la revisó antes de publicarla. El registro y los errores corregidos están en [docs/evidencia/BEDROCK.md](docs/evidencia/BEDROCK.md). Arquitectura y costos en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) y [docs/FINOPS.md](docs/FINOPS.md).
+Amazon Bedrock redacta temáticas nuevas con `npm run generate:theme`, fuera del juego. La temática **Sistema solar** salió de ahí con Amazon Nova Lite y una persona la revisó antes de publicarla. Se puede jugar en la demo: elige "Lotería Solar" al crear la sala. El registro y los errores corregidos están en [docs/evidencia/BEDROCK.md](docs/evidencia/BEDROCK.md). Arquitectura y costos en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) y [docs/FINOPS.md](docs/FINOPS.md).
 
 ## Seguridad
 
