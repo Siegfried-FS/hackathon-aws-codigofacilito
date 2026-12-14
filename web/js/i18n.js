@@ -94,7 +94,7 @@ const EN = {
   'El código tiene 6 caracteres.': 'The code has 6 characters.',
   'Listo, volviste. Entrando a tu sala...': 'Welcome back. Opening your room...',
   'Listo, volviste. Escribe el código de tu sala para entrar.': 'Welcome back. Type your room code to join.',
-  'Cómo funciona el': 'How it works:',
+  'Cómo funciona el': 'How it works in the',
   'Arcade': 'Arcade',
   'Multijugador en el navegador, con servicios serverless de AWS.': 'Multiplayer in the browser, built on serverless AWS services.',
   'Salas privadas': 'Private rooms',

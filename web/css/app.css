@@ -390,3 +390,10 @@ button.game-card { width: 100%; text-align: left; color: inherit; font: inherit;
 
 /* Language switch */
 .btn-lang { font-weight: 800; letter-spacing: 0.06em; min-width: 2.6rem; }
+
+/* Layout: even rows for 4 games and 6 features, cards read top-down */
+.feature { justify-content: flex-start; }
+.feature-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+@media (min-width: 1024px) { .games-grid { grid-template-columns: repeat(2, 1fr); } }
+.game-pick { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 360px) { .game-pick { grid-template-columns: repeat(2, 1fr); } }
