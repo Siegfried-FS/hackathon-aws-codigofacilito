@@ -87,3 +87,14 @@ Auditoría con axe-core (reglas WCAG 2 A y AA) en inicio, acerca de, sala, Loter
 | Clara | 2 reglas: textos dorados y grises entre 3.7:1 y 4.4:1, verdes de 1.2:1, enlace del pie sin subrayado | 0 fallas |
 
 Los colores se oscurecieron lo justo para llegar a 4.5:1 o más, sin cambiar la paleta.
+
+## Lighthouse
+
+Lighthouse 11 sobre la página de inicio en producción, con su perfil de celular. Se corrió dos veces y las dos dieron lo mismo.
+
+| | Rendimiento | Accesibilidad | Buenas prácticas | SEO | Primer contenido | Contenido principal |
+|---|---|---|---|---|---|---|
+| Antes | 82 | 100 | 100 | 100 | 1.8 s | 4.5 s |
+| Después | 87 | 100 | 100 | 100 | 1.3 s | 3.9 s |
+
+El cambio fue servir Lilita One y Nunito desde el propio sitio, en lugar de Google Fonts, que bloqueaba el render unos 850 ms, y pasar las portadas a WebP (de 344 KB a 66 KB). Con eso la CSP también se cierra: `font-src 'self'`. Lo que queda se debe a que la página se dibuja con JavaScript. Bajarlo más pide pre-renderizar el HTML.
