@@ -10,6 +10,7 @@ Proyecto del *Hackathon AWS desde Cero* de Código Facilito (11 al 14 de diciemb
 
 - Demo: https://main.dxvgwnj4b88fe.amplifyapp.com
 - Video: https://youtu.be/05w8bMi96rw
+- Autor: Roberto Flores Segundo
 - Licencia: MIT
 
 ## Pruébalo en 2 minutos
@@ -73,7 +74,7 @@ Amazon Bedrock redacta temáticas nuevas con `npm run generate:theme`, fuera del
 
 ## Costo
 
-Del 11 al 14 de diciembre el juego usó **0.25 USD**, casi todo en minutos de build de Amplify. Las partidas costaron menos de 2 centavos. Los créditos de AWS cubrieron el uso, así que se pagaron $0.00. Sin jugadores no queda nada encendido. Desglose en [docs/FINOPS.md](docs/FINOPS.md) y arquitectura en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+La capa gratuita cubre Lambda, Cognito, Polly y CloudFront. Del 11 al 14 de diciembre, el resto del juego usó **0.25 USD**, casi todo en minutos de build de Amplify, y lo pagaron los créditos gratis de la cuenta, así que se pagaron $0.00. Las partidas costaron menos de 2 centavos. Sin jugadores no queda nada encendido. Desglose en [docs/FINOPS.md](docs/FINOPS.md) y arquitectura en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Seguridad
 

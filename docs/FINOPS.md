@@ -46,7 +46,7 @@ Conclusión: Lambda, DynamoDB y Cognito son gratis para siempre a esta escala. A
 
 ## Costo real
 
-Cuenta de la demo, del 11 al 14 de diciembre de 2026, según AWS Cost Explorer el 14 de diciembre a las 11:00 (el día 14 todavía está incompleto). La tabla separa el uso real del monto pagado: los créditos de AWS de la cuenta cubrieron todo.
+Cuenta de la demo, del 11 al 14 de diciembre de 2026, según AWS Cost Explorer el 14 de diciembre a las 11:00 (el día 14 todavía está incompleto). La tabla separa el uso real del monto pagado. La capa gratuita cubre Lambda, Cognito, Polly y CloudFront, por eso no tienen cargo. El resto se cobró y lo pagaron los créditos gratis de la cuenta: Cost Explorer muestra un crédito igual al cargo en cada servicio.
 
 | Concepto | Uso (USD) |
 |---|---|
@@ -55,7 +55,7 @@ Cuenta de la demo, del 11 al 14 de diciembre de 2026, según AWS Cost Explorer e
 | Amazon API Gateway | 0.015 |
 | AWS Secrets Manager (token de GitHub para Amplify) | 0.015 |
 | Amazon S3, DynamoDB y Bedrock (Nova Lite) | 0.008 |
-| Lambda, Cognito, Polly y CloudFront | 0.000 (capa gratuita) |
+| Lambda, Cognito, Polly y CloudFront | 0.000 (los cubre la capa gratuita) |
 | **Hacer el video y revisar costos** | **0.328** |
 | Amazon EC2 c7i.4xlarge para renderizar el video (22 min) y su IP pública | 0.268 |
 | Consultas a la API de Cost Explorer | 0.060 |
