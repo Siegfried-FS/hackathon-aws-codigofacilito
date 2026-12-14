@@ -142,14 +142,14 @@ export async function renderHome(root) {
       h('div', { class: 'games-grid' }, GAME_ORDER.map((id) => gameCard(GAMES[id]))))),
     playPanel,
     h('section', { class: 'section' }, h('div', { class: 'section-container' },
-      h('h2', { class: 'section-title' }, 'Lo nuevo en el ', h('span', { class: 'section-title-accent' }, 'Arcade')),
-      h('p', { class: 'section-subtitle' }, 'Multijugador en el navegador, resuelto con servicios serverless de AWS.'),
+      h('h2', { class: 'section-title' }, 'Cómo funciona el ', h('span', { class: 'section-title-accent' }, 'Arcade')),
+      h('p', { class: 'section-subtitle' }, 'Multijugador en el navegador, con servicios serverless de AWS.'),
       h('div', { class: 'feature-grid' },
         feature('door-closed', 'Salas privadas', 'Cada grupo juega con su código. Los datos de una sala nunca se mezclan con otra.'),
         feature('ranking-star', 'Marcador que se guarda', 'Vuelve el domingo siguiente y la sala conserva los puntos. El anfitrión puede reiniciarlos.'),
         feature('user-clock', 'Pausar, retirar y sumar', 'Quien se aparta no entra en turnos ni suma puntos. Quien llega tarde entra en la siguiente ronda.'),
         feature('shield-halved', 'Lotería sin trampa', 'El servidor reparte los tableros y revisa cada "¡Lotería!" contra las cartas que de verdad salieron.'),
         feature('volume-xmark', 'Audio sin eco', 'La voz suena en el equipo del anfitrión. Los invitados entran en silencio para no hacer eco en la misma sala.'),
-        feature('layer-group', 'Otras temáticas', 'Una temática es un archivo. Quien despliega el proyecto puede pedirle a Amazon Bedrock un borrador con un comando, revisarlo y publicarlo. Bedrock no se usa mientras se juega.'))))
+        feature('layer-group', 'Otras temáticas', 'Una temática es un archivo. Quien despliega el proyecto puede pedirle a Amazon Bedrock un borrador con un comando, revisarlo y publicarlo, como la Lotería Solar. Bedrock no se usa mientras se juega.'))))
   );
 }

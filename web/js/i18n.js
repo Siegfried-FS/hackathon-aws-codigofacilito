@@ -94,9 +94,9 @@ const EN = {
   'El código tiene 6 caracteres.': 'The code has 6 characters.',
   'Listo, volviste. Entrando a tu sala...': 'Welcome back. Opening your room...',
   'Listo, volviste. Escribe el código de tu sala para entrar.': 'Welcome back. Type your room code to join.',
-  'Lo nuevo en el': 'New in the',
+  'Cómo funciona el': 'How it works:',
   'Arcade': 'Arcade',
-  'Multijugador en el navegador, resuelto con servicios serverless de AWS.': 'Multiplayer in the browser, built on serverless AWS services.',
+  'Multijugador en el navegador, con servicios serverless de AWS.': 'Multiplayer in the browser, built on serverless AWS services.',
   'Salas privadas': 'Private rooms',
   'Cada grupo juega con su código. Los datos de una sala nunca se mezclan con otra.': 'Each group plays with its own code. One room never sees another room\'s data.',
   'Marcador que se guarda': 'A scoreboard that lasts',
@@ -371,7 +371,7 @@ const EN = {
   'Código: licencia MIT.': 'Code: MIT license.',
 
   // ---- About, updated
-  'Una temática es un archivo. Quien despliega el proyecto puede pedirle a Amazon Bedrock un borrador con un comando, revisarlo y publicarlo. Bedrock no se usa mientras se juega.': 'A theme is a file. Whoever deploys the project can ask Amazon Bedrock for a draft with one command, review it and publish it. Bedrock is not used during play.',
+  'Una temática es un archivo. Quien despliega el proyecto puede pedirle a Amazon Bedrock un borrador con un comando, revisarlo y publicarlo, como la Lotería Solar. Bedrock no se usa mientras se juega.': 'A theme is a file. Whoever deploys the project can ask Amazon Bedrock for a draft with one command, review it and publish it, like the Solar Lotería. Bedrock is not used while playing.',
 
 
   // ---- server messages (the API answers in Spanish)
