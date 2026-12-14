@@ -36,7 +36,7 @@ Y el Papalote: vuelas sobre un pueblo, esquivas a las brujas de Catemaco y conte
 
 **9 · Arquitectura · 100 % serverless con CDK**
 
-Ahora, lo que pasa por dentro cuando marco una carta. Amplify publica el sitio cada vez que subo un cambio a GitHub. La jugada sale con un token de Cognito. API Gateway revisa el token y frena a quien mande de más. Lambda aplica las reglas del juego. DynamoDB, que en la Lotería es más rápida que el chisme de la vecina, guarda la sala y el marcador, y borra solo lo que ya nadie usa. Polly canta, S3 guarda el audio y CloudFront lo entrega rapidito. Todo está escrito en CDK: con un comando lo tienes en tu cuenta. ¿Cuánto me ha costado? La capa gratuita cubre Lambda, Cognito, Polly y CloudFront. Lo demás, 25 centavos en 4 días, casi todo es compilar el sitio, lo pagaron los créditos gratis de mi cuenta. Es serverless: si nadie juega, pues no se paga.
+Ahora, lo que pasa por dentro cuando marco una carta. Amplify publica el sitio cada vez que subo un cambio a GitHub. La jugada sale con un token de Cognito. API Gateway revisa el token y frena a quien mande de más. Lambda aplica las reglas del juego. DynamoDB, que en la Lotería es más rápida que el chisme de la vecina, guarda la sala y el marcador, y borra solo lo que ya nadie usa. Polly canta, S3 guarda el audio y CloudFront lo entrega rapidito. Todo está escrito en CDK: con un comando lo tienes en tu cuenta. ¿Cuánto me ha costado? La capa gratuita cubre Lambda, Cognito, Polly y CloudFront. Lo demás, 25 centavos en 4 días, casi todo es compilar el sitio, lo pagaron mis créditos gratis de eventos. Que, si no lo saben, AWS de repente regala 25 dólares. Es serverless: si nadie juega, pues no se paga.
 
 **10 · Contenido como datos · Kiro y Bedrock**
 
@@ -48,5 +48,5 @@ No me quedé en 'funciona en mi máquina'. Hay 74 pruebas automáticas; algunas 
 
 **12 · Aprender en comunidad**
 
-Soy Roberto Flores Segundo. Este es mi primer video en YouTube, y lo grabé con gripa, así que gracias por aguantarme. Mi idea es simple: que aprender la nube se sienta como jugar con los amigos, que cada comunidad ponga sus temas, sus idiomas y sus juegos. Aprender hoy está a un tutorial de distancia. Aprender en comunidad es otra cosa. ¿Con qué temática cambiarías el Arcade? Déjame tus comentarios. ¡Corre y se va!
+Soy Roberto Flores Segundo. Este es mi primer video en YouTube. Aproveché el hackatón de Código Facilito para animarme a hacer este video, y lo grabé con gripa, así que gracias por aguantarme. Mi idea es simple: que aprender la nube se sienta como jugar con los amigos, que cada comunidad ponga sus temas, sus idiomas y sus juegos. Aprender hoy está a un tutorial de distancia. Aprender en comunidad es otra cosa. ¿Con qué temática cambiarías el Arcade? Déjame tus comentarios. ¡Corre y se va!
 
