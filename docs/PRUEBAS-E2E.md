@@ -76,3 +76,14 @@ Con Playwright (Chromium), en laptop (1440x900) y celular (390x844), en español
 | Ninguna vista trae la palabra de Deploy fallido mientras la ronda sigue | Mandar la respuesta en la vista | ✅ |
 
 Cada bug se plantó, la prueba falló y el código se restauró. También valida la temática generada con Bedrock.
+
+## Accesibilidad
+
+Auditoría con axe-core (reglas WCAG 2 A y AA) en inicio, acerca de, sala, Lotería, Pirinola y Deploy fallido, en las dos paletas. Script: `scripts/a11y-audit.mjs`.
+
+| Paleta | Antes | Después |
+|---|---|---|
+| Naranja (oscura) | 1 regla: número de la carta con contraste 4.1:1 | 0 fallas |
+| Clara | 2 reglas: textos dorados y grises entre 3.7:1 y 4.4:1, verdes de 1.2:1, enlace del pie sin subrayado | 0 fallas |
+
+Los colores se oscurecieron lo justo para llegar a 4.5:1 o más, sin cambiar la paleta.
