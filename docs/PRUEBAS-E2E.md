@@ -60,6 +60,15 @@ Con Playwright (Chromium), en laptop (1440x900) y celular (390x844), en español
 
 ![Lotería Solar en producción](img/sistema-solar.jpg)
 
-## Pruebas unitarias
+## Pruebas unitarias y de propiedades
 
-`npm test`: 58 pruebas del motor (Vitest), todas pasan. También validan la temática generada con Bedrock.
+`npm test` corre 64 pruebas (Vitest), y todas pasan. 6 son **pruebas de propiedades** con fast-check (`backend/test/properties.test.ts`): cada regla se revisa en 200 partidas al azar por corrida, con distinto número de jugadores, cartas cantadas, giros y letras.
+
+| Propiedad | Bug plantado para comprobar que la prueba lo detecta | ¿Lo detectó? |
+|---|---|---|
+| Una Lotería solo se acepta si salieron las 16 cartas del tablero | Aceptar con 1 carta faltante | ✅ |
+| Ninguna vista trae el mazo ni tableros ajenos | Mandar el mazo en la vista | ✅ |
+| Las fichas de la Pirinola no se crean ni se pierden | Regalar 1 ficha en cada "toma" | ✅ |
+| Ninguna vista trae la palabra de Deploy fallido mientras la ronda sigue | Mandar la respuesta en la vista | ✅ |
+
+Cada bug se plantó, la prueba falló y el código se restauró. También valida la temática generada con Bedrock.
