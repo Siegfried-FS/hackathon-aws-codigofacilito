@@ -24,11 +24,11 @@ Para ver cómo funciona cada servicio de AWS en el proyecto, empieza por la tabl
 | Fácil | Crear una temática nueva de otra materia. Copia `themes/python-basico` y cambia cartas, cantos, descripciones y trivias. |
 | Fácil | Escribir más trivias o descripciones, o traducir una temática a otro idioma. |
 | Fácil | Probar el juego con un lector de pantalla y corregir etiquetas y orden de lectura. |
-| Medio | Hoy la respuesta correcta de cada trivia viaja al navegador. Quitarla y que el servidor diga si acertaste. |
+| Medio | Modo examen: que el servidor no envíe la respuesta de la trivia hasta que contestes. |
 | Medio | Lotería por patrones (línea, esquinas) además del tablero lleno. |
 | Medio | Pantalla final de la sesión con podio y descarga del marcador. |
 | Medio | Control de un solo toque para el Papalote en celular. |
-| Avanzado | Sincronía por WebSocket (API Gateway) en lugar del sondeo cada 2 segundos. |
+| Avanzado | Modo torneo que sume los puntos de varias salas en un solo marcador. |
 | Avanzado | Entrar con Google para quien organiza (Cognito con proveedor federado), manteniendo a las personas invitadas sin cuenta. |
 | Avanzado | Frenar el abuso: límite por persona o AWS WAF. Ya existe un tope de 10 salas nuevas por persona al día. |
 

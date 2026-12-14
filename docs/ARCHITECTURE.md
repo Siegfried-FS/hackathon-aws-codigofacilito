@@ -43,7 +43,7 @@ flowchart LR
 
 Cada escritura es una transacción con condición `version = leída`. Si dos acciones chocan, la segunda se reintenta con el estado nuevo. Los elementos llevan TTL de 180 días tras la última actividad, o de 14 días si en la sala nunca se jugó, así que nadie tiene que limpiar las salas sobrantes. Como cada sala usa su propia partición, no hay cruce de datos entre grupos.
 
-**Sincronía por sondeo.** Cada cliente consulta `GET /api/rooms/{code}?v=<versión>` cada 2 s (8 s con la pestaña oculta). Si nada cambió, la respuesta es `{unchanged:true}`. Se eligió sobre WebSockets para reducir piezas y costo. Cambiarlo a WebSocket API queda como mejora.
+**Sincronía por sondeo.** Cada cliente consulta `GET /api/rooms/{code}?v=<versión>` cada 2 s (8 s con la pestaña oculta). Si nada cambió, la respuesta es `{unchanged:true}`. Así la sala se mantiene al día con pocas piezas y sin conexiones abiertas que cobrar.
 
 **Motor puro.** `backend/src/engine/` no llama a AWS y recibe el generador aleatorio como parámetro, por lo que las reglas se prueban de forma determinista.
 
@@ -74,6 +74,5 @@ Cada escritura es una transacción con condición `version = leída`. Si dos acc
 
 ## Qué no cubre aún
 
-- Tiempo real por WebSocket.
 - Recuperar la identidad si se borra el navegador.
 - Moderación del contenido que genera `generate:theme` más allá de la validación de formato.

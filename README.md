@@ -135,7 +135,7 @@ docs/       Arquitectura, FinOps, pruebas, evidencia de Bedrock, guion del video
 
 ## Lo que sigue
 
-- **Sala en tiempo real.** Hoy la sala se actualiza cada 2 segundos. El siguiente paso es API Gateway WebSocket.
+- **Más idiomas.** Hoy cada sala mezcla español e inglés. Una temática es un archivo, así que sumar otro idioma es traducir ese archivo.
 - **Más temáticas.** Cualquiera puede proponer la suya con el spec `add-new-theme` y revisarla con `npm test`.
 - **Juegos de otros países.** El spec `add-new-game` explica cómo sumar un juego tradicional con su motor y sus pruebas.
 

@@ -44,9 +44,9 @@ export function renderAbout(root) {
     h('section', { class: 'section section--alt' }, h('div', { class: 'section-container' },
       h('h2', { class: 'section-title' }, 'Lo que ', h('span', { class: 'section-title-accent' }, 'sigue')),
       h('div', { class: 'feature-grid' },
-        card('bolt', 'Sala en tiempo real', 'Hoy la sala se actualiza cada 2 segundos. El siguiente paso es API Gateway WebSocket para que cada jugada llegue al instante.'),
+        card('language', 'Más idiomas', 'Hoy cada sala mezcla español e inglés. Una temática es un archivo, así que sumar otro idioma es traducir ese archivo.'),
         card('layer-group', 'Más temáticas', 'Python, matemáticas o el sistema solar ya caben en un archivo. Cualquiera puede proponer la suya con el spec add-new-theme de Kiro.'),
-        card('earth-americas', 'Juegos de otros países', 'Con el spec add-new-game, cada comunidad puede sumar el juego tradicional que jugaba de niña o de niño.')))),
+        card('earth-americas', 'Juegos de otros países', 'Con el spec add-new-game, cada comunidad puede sumar el juego tradicional que conoce desde la infancia.')))),
 
     h('section', { class: 'section' }, h('div', { class: 'section-container' },
       h('h2', { class: 'section-title' }, 'Tecnologías de ', h('span', { class: 'section-title-accent' }, 'AWS')),

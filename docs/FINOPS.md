@@ -68,4 +68,3 @@ Casi todo el costo del juego son los builds de Amplify, que se pagan por minuto 
 ## Cómo reducir más
 
 - Subir el intervalo de sondeo a 3 o 4 s.
-- Pasar a WebSocket API si hay muchas salas simultáneas.
