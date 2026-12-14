@@ -54,6 +54,10 @@ El script juega como un navegador: crea dos invitados en Cognito, abre una sala,
 | Temática con Bedrock | se juega Lotería con esa temática | ✅ | sala YAHU5Z |
 | Temática con Bedrock | Polly canta una carta de esa temática | ✅ | Deimos: /media/audio/sistema-solar/18-6842e5f9ab.mp3 |
 
+## En GitHub Actions
+
+La misma prueba corrió en GitHub Actions, fuera de mi equipo: [ejecución 49373964136](https://github.com/Siegfried-FS/hackathon-aws-codigofacilito/actions/runs/49373964136), 45 de 45 comprobaciones pasan. El flujo `CI` corre las pruebas, el typecheck y el synth de CDK en cada push; la prueba contra la demo se lanza a mano con `e2e = true`.
+
 ## Revisión en navegador
 
 Con Playwright (Chromium), en laptop (1440x900) y celular (390x844), en español e inglés: inicio, juegos, acerca de, crear sala y cambiar entre los 4 juegos. Resultado: 0 errores de consola, 0 respuestas HTTP con error y ninguna página más ancha que la pantalla. La temática Sistema solar aparece en el selector, se reparte y se canta sin errores.
