@@ -23,7 +23,7 @@ frontend:
         - key: Referrer-Policy
           value: strict-origin-when-cross-origin
         - key: Content-Security-Policy
-          value: "default-src 'self'; img-src 'self' data:; media-src 'self' https://*.cloudfront.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://*.execute-api.us-east-1.amazonaws.com https://cognito-idp.us-east-1.amazonaws.com; base-uri 'none'; form-action 'none'"
+          value: "default-src 'self'; img-src 'self' data:; media-src 'self' https://*.cloudfront.net; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://*.execute-api.us-east-1.amazonaws.com https://cognito-idp.us-east-1.amazonaws.com; base-uri 'none'; form-action 'none'"
     - pattern: 'config.json'
       headers:
         - key: Cache-Control

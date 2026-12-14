@@ -1,17 +1,17 @@
 // Game catalog: Lotería, Pirinola, Deploy fallido and Papalote.
 export const GAMES = {
   loteria: {
-    id: 'loteria', name: 'Lotería AWS', cover: '/assets/covers/loteria-aws-geek.jpeg',
+    id: 'loteria', name: 'Lotería AWS', cover: '/assets/covers/loteria-aws-geek.webp',
     desc: 'Tableros de 4x4 repartidos por el servidor, narrador con voz de Amazon Polly y niveles como Cloud Practitioner (CLF-C02).',
     tags: [['users', 'Hasta 16'], ['graduation-cap', 'Niveles']],
   },
   pirinola: {
-    id: 'pirinola', name: 'Pirinola Cloud', cover: '/assets/covers/pirinola-cloud.jpeg',
+    id: 'pirinola', name: 'Pirinola Cloud', cover: '/assets/covers/pirinola-cloud.webp',
     desc: 'La pirinola 3D de siempre: toma, pon y toma todo por turnos, con trivias de AWS y retos rompehielos.',
     tags: [['users', '2 a 16'], ['handshake', 'Rompehielos']],
   },
   papalote: {
-    id: 'papalote', name: 'El Papalote de los Vientos', cover: '/assets/covers/papalote-de-los-vientos.jpeg',
+    id: 'papalote', name: 'El Papalote de los Vientos', cover: '/assets/covers/papalote-de-los-vientos.webp',
     desc: 'Vuela sobre el pueblo, esquiva a la Bruja de Catemaco, cohetes y piñatas, y responde trivias en las nubes térmicas.',
     tags: [['user', 'Cada quien vuela'], ['wind', 'Arcade']],
   },
