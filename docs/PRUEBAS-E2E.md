@@ -56,7 +56,7 @@ El script juega como un navegador: crea dos invitados en Cognito, abre una sala,
 
 ## En GitHub Actions
 
-La misma prueba corrió en GitHub Actions, fuera de mi equipo: [ejecución 49373964136](https://github.com/Siegfried-FS/hackathon-aws-codigofacilito/actions/runs/49373964136), 45 de 45 comprobaciones pasan. El flujo `CI` corre las pruebas, el typecheck y el synth de CDK en cada push; la prueba contra la demo se lanza a mano con `e2e = true`.
+La misma prueba corrió en GitHub Actions, fuera de mi equipo: [ejecución 49373964136](https://github.com/Siegfried-FS/hackathon-aws-codigofacilito/actions/runs/49373964136), 45 de 45 comprobaciones pasan. El flujo `CI` corre en cada push las pruebas, el typecheck, el synth de CDK y esta prueba contra la demo.
 
 ## Revisión en navegador
 
@@ -66,7 +66,7 @@ Con Playwright (Chromium), en laptop (1440x900) y celular (390x844), en español
 
 ## Pruebas unitarias y de propiedades
 
-`npm test` corre 64 pruebas (Vitest), y todas pasan. 6 son **pruebas de propiedades** con fast-check (`backend/test/properties.test.ts`): cada regla se revisa en 200 partidas al azar por corrida, con distinto número de jugadores, cartas cantadas, giros y letras.
+`npm test` corre 74 pruebas (Vitest), y todas pasan. 9 son **pruebas de propiedades** con fast-check (`backend/test/properties.test.ts`): cada regla se revisa en 200 partidas al azar por corrida, con distinto número de jugadores, cartas cantadas, giros y letras.
 
 | Propiedad | Bug plantado para comprobar que la prueba lo detecta | ¿Lo detectó? |
 |---|---|---|
