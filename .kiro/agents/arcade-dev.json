@@ -1,0 +1,23 @@
+{
+  "name": "arcade-dev",
+  "description": "Desarrollo de Arcade Cloud: sigue el steering del proyecto y corre las pruebas cuando cambia una regla de juego o una temática.",
+  "prompt": "Trabajas en Arcade Cloud. Sigue .kiro/steering/project.md: el contenido vive en themes/, el motor en backend/src/engine/ es puro y cada regla nueva lleva prueba. Para temáticas usa el spec add-new-theme; para juegos, add-new-game.",
+  "tools": ["read", "write", "shell", "grep", "glob", "code"],
+  "allowedTools": ["read", "grep", "glob", "code"],
+  "toolsSettings": {
+    "shell": { "allowedCommands": ["npm test", "npm run typecheck", "npm run synth", "git status.*", "git diff.*"], "autoAllowReadonly": true }
+  },
+  "resources": [
+    "file://.kiro/steering/project.md",
+    "file://.kiro/specs/README.md",
+    "file://README.md"
+  ],
+  "hooks": {
+    "agentSpawn": [
+      { "command": "git status --short --branch | head -15" }
+    ],
+    "postToolUse": [
+      { "matcher": "write", "command": ".kiro/hooks/test-on-rule-change.sh", "timeout_ms": 60000 }
+    ]
+  }
+}

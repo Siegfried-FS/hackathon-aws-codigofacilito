@@ -109,7 +109,7 @@ La URL pública aparece en la salida `SiteUrl`. Para quitar todo: `npm run destr
 
 ## Crear una temática
 
-Una temática es un archivo `themes/<id>/theme.json`. Copia `themes/python-basico`, cambia el contenido y corre `npm test`. Con Kiro: "Usa el spec `add-new-theme` para crear una temática sobre <tema>". Para un juego nuevo existe el spec `add-new-game`. Más ideas en [CONTRIBUTING.md](CONTRIBUTING.md).
+Una temática es un archivo `themes/<id>/theme.json`. Copia `themes/python-basico`, cambia el contenido y corre `npm test`. Con Kiro: "Usa el spec `add-new-theme` para crear una temática sobre <tema>". Para un juego nuevo existe el spec `add-new-game`. El agente `arcade-dev` (`.kiro/agents/`) trae un hook que corre las pruebas cada vez que cambia una regla o una temática. Más ideas en [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Estructura
 
