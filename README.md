@@ -29,6 +29,9 @@ Proyecto del *Hackathon AWS desde Cero* de Código Facilito (11 al 14 de diciemb
 
 Aprender AWS repitiendo una lista aburre. Aquí cada servicio es una carta, una trivia o una palabra por adivinar dentro de juegos tradicionales mexicanos. Cada carta de la Lotería se canta con una frase y su nombre, por ejemplo "¡Más rápida que el chisme de la vecina! Amazon DynamoDB", y al oírla varias veces el servicio se vuelve familiar. Es para aulas, talleres y grupos de estudio, y cada persona juega en español o inglés en la misma sala.
 
+**Misión:** que aprender la nube se sienta como jugar con los amigos, con risas, con turnos y con la voz que canta cada carta.
+**Visión:** un arcade abierto donde cada comunidad pone sus temas, sus idiomas y los juegos tradicionales de su país.
+
 ## Cómo se juega
 
 1. Crea una sala con tu apodo, el juego y la temática.
@@ -118,6 +121,12 @@ themes/     Contenido de juego como datos
 docs/       Arquitectura, FinOps, guion del video
 .kiro/      Specs y steering de Kiro
 ```
+
+## Lo que sigue
+
+- **Sala en tiempo real.** Hoy la sala se actualiza cada 2 segundos. El siguiente paso es API Gateway WebSocket.
+- **Más temáticas.** Cualquiera puede proponer la suya con el spec `add-new-theme` y revisarla con `npm test`.
+- **Juegos de otros países.** El spec `add-new-game` explica cómo sumar un juego tradicional con su motor y sus pruebas.
 
 ## Licencias
 
