@@ -1,0 +1,1 @@
+Fuente de `docs/presentacion.pdf`. Las imágenes y tipografías se copian de `docs/img/`, `web/assets/covers/` y `web/vendor/fonts/` a la misma carpeta, y el PDF se exporta con Playwright (`page.pdf`, 1920x1080).

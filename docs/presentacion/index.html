@@ -1,0 +1,111 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Arcade Cloud</title>
+<style>
+@font-face{font-family:Lilita;src:url(LilitaOne-latin-135926.woff2)}
+@font-face{font-family:Nunito;src:url(Nunito-latin-ff573f.woff2);font-weight:200 1000}
+@page{size:1920px 1080px;margin:0}
+*{box-sizing:border-box;margin:0}
+body{background:#161010;font-family:Nunito;color:#F5ECD7}
+.s{width:1920px;height:1080px;padding:90px 120px;position:relative;overflow:hidden;page-break-after:always;
+  background:radial-gradient(circle at 30% 20%,#3a2414 0,#161010 60%)}
+.s::before{content:"";position:absolute;top:0;left:0;right:0;height:26px;
+  background:repeating-linear-gradient(90deg,#B8541E 0 40px,#E8A730 40px 80px,#5A8C4F 80px 120px,#3A6F9F 120px 160px,#A84535 160px 200px);
+  clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+h1{font-family:Lilita;font-size:120px;line-height:1;font-weight:400}
+h2{font-family:Lilita;font-size:72px;font-weight:400;margin-bottom:40px}
+.g{color:#E8A730}.m{color:#C9A882}
+p,li{font-size:34px;line-height:1.45}
+ul{padding-left:40px} li{margin:10px 0}
+.kick{font-weight:800;letter-spacing:4px;color:#E8A730;font-size:26px;margin-bottom:24px}
+.n{position:absolute;bottom:40px;right:70px;color:#C9A882;font-size:22px}
+.row{display:flex;gap:50px;align-items:center}
+.card{background:rgba(36,24,16,.92);border:1px solid rgba(232,167,48,.35);border-radius:22px;padding:28px 32px}
+.card b{font-family:Lilita;font-weight:400;font-size:38px;color:#E8A730;display:block;margin-bottom:8px}
+.card span{font-size:27px;color:#C9A882;line-height:1.4;display:block}
+.grid{display:grid;gap:28px}
+img.shot{border-radius:18px;border:1px solid rgba(232,167,48,.35);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+table{border-collapse:collapse;font-size:30px;width:100%}
+td,th{padding:12px 18px;border-bottom:1px solid rgba(232,167,48,.25);text-align:left}
+th{color:#E8A730;font-weight:800} td.r{text-align:right;font-variant-numeric:tabular-nums}
+.big{font-family:Lilita;font-size:150px;color:#7FD868;line-height:1}
+</style></head><body>
+
+<section class="s"><div class="row" style="height:100%">
+ <div style="flex:1"><div class="kick">HACKATHON AWS DESDE CERO · CÓDIGO FACILITO · RETO 4 VIDEOJUEGOS</div>
+ <h1>Arcade <span class="g">Cloud</span></h1>
+ <p style="font-size:44px;margin-top:30px">Aprende AWS jugando Lotería, Pirinola,<br>Papalote y Deploy fallido.</p>
+ <p class="m" style="margin-top:50px">Roberto Flores Segundo</p></div>
+ <img class="shot" src="inicio.jpg" style="width:820px"></div><div class="n">1</div></section>
+
+<section class="s"><h2>El <span class="g">problema</span></h2>
+ <div class="row"><div style="flex:1"><ul>
+ <li>Aprender AWS suele ser memorizar una lista de nombres: aburre y se olvida.</li>
+ <li>Las herramientas de estudio piden cuenta, correo o contraseña. Eso deja fuera a menores de edad y a grupos casuales.</li>
+ <li>En una misma clase o comunidad no todos hablan el mismo idioma.</li></ul></div>
+ <div class="card" style="width:640px"><b>La idea</b><span>Juegos que la gente ya conoce desde niña. Cada carta, trivia o palabra es un servicio de AWS. Al oír la misma carta varias veces, el servicio se vuelve familiar.</span><br>
+ <span style="font-family:Lilita;color:#F5ECD7;font-size:36px">"¡Más rápida que el chisme de la vecina…! ¡Amazon DynamoDB!"</span></div></div>
+ <div class="n">2</div></section>
+
+<section class="s"><h2>Cuatro <span class="g">juegos</span></h2>
+ <div class="grid" style="grid-template-columns:repeat(4,1fr)">
+ <div class="card"><img src="loteria-aws-geek.webp" style="height:200px;border-radius:12px"><b>Lotería AWS</b><span>Amazon Polly canta las cartas. Niveles como Cloud Practitioner. El servidor revisa cada "¡Lotería!".</span></div>
+ <div class="card"><img src="pirinola-cloud.webp" style="height:200px;border-radius:12px"><b>Pirinola Cloud</b><span>Si te toca poner fichas, te salvas contestando bien una trivia de AWS.</span></div>
+ <div class="card"><img src="papalote-de-los-vientos.webp" style="height:200px;border-radius:12px"><b>Papalote</b><span>Vuela sobre el pueblo, esquiva a la Bruja de Catemaco y responde en las nubes.</span></div>
+ <div class="card"><img src="deploy-fallido.svg" style="height:200px;border-radius:12px;background:#222"><b>Deploy fallido</b><span>El ahorcado de ingenieros: cada letra mala rompe una etapa del pipeline.</span></div></div>
+ <p class="m" style="margin-top:40px">Salas privadas de hasta 16 personas · entrada con un apodo · español e inglés en la misma sala · marcador de 180 días</p>
+ <div class="n">3</div></section>
+
+<section class="s"><h2>Una sala, <span class="g">dos idiomas</span></h2>
+ <div class="row"><img class="shot" src="loteria.jpg" style="width:1050px"><img class="shot" src="celular.jpg" style="height:760px"></div>
+ <p class="m" style="margin-top:24px">Laptop en español, celular en inglés: la misma partida.</p><div class="n">4</div></section>
+
+<section class="s"><h2>Sin <span class="g">trampa</span>: el servidor manda</h2>
+ <div class="row"><div style="flex:1"><ul>
+ <li>El mazo, los tableros ajenos y la palabra de Deploy fallido viven en DynamoDB. El navegador solo recibe su vista.</li>
+ <li>Lambda revisa cada "¡Lotería!" contra las cartas que de verdad salieron.</li>
+ <li>Cognito firma el token de cada invitado y API Gateway lo valida y limita el tráfico.</li></ul></div>
+ <img class="shot" src="rechazo.jpg" style="height:720px"></div><div class="n">5</div></section>
+
+<section class="s"><h2>Arquitectura <span class="g">100 % serverless</span></h2>
+ <img src="arquitectura-dark.png" style="height:840px;display:block;margin:-20px auto 0;border-radius:14px">
+ <div class="n">6</div></section>
+
+<section class="s"><h2>Lo que <span class="g">cuesta</span></h2>
+ <div class="row" style="align-items:flex-start"><div style="flex:1">
+ <table><tr><th>Uso del juego, 11 al 14 de diciembre</th><th style="text-align:right">USD</th></tr>
+ <tr><td>Amplify (minutos de build)</td><td class="r">0.211</td></tr>
+ <tr><td>API Gateway</td><td class="r">0.015</td></tr>
+ <tr><td>Secrets Manager</td><td class="r">0.015</td></tr>
+ <tr><td>S3, DynamoDB y Bedrock</td><td class="r">0.008</td></tr>
+ <tr><td>Lambda, Cognito, Polly, CloudFront (capa gratuita)</td><td class="r">0.000</td></tr>
+ <tr><td><b>Total</b></td><td class="r"><b>0.249</b></td></tr></table></div>
+ <div class="card" style="width:560px;text-align:center"><span>Pagado</span><div class="big">$0.00</div><span>Los créditos gratis de la cuenta cubrieron el uso. Las partidas costaron menos de 2 centavos. Sin jugadores no queda nada encendido.</span></div></div>
+ <p class="m" style="margin-top:30px">Fuente: AWS Cost Explorer. Desglose en docs/FINOPS.md.</p><div class="n">7</div></section>
+
+<section class="s"><h2>El contenido es <span class="g">datos</span></h2>
+ <div class="row"><div style="flex:1"><ul>
+ <li>Una temática es un archivo <b class="g">theme.json</b>: AWS, Python, sistema solar o lo que quieras.</li>
+ <li><b class="g">Amazon Bedrock</b> (Nova Lite) redactó la Lotería Solar. Al revisarla corregí errores: decía que Plutón es planeta y que Tritón es luna de Marte.</li>
+ <li>El modelo propone; una persona revisa. Durante la partida no se usa IA.</li></ul></div>
+ <img class="shot" src="sistema-solar.jpg" style="width:720px"></div><div class="n">8</div></section>
+
+<section class="s"><h2>Hecho con <span class="g">Kiro</span>, probado con evidencia</h2>
+ <div class="grid" style="grid-template-columns:1fr 1fr">
+ <div class="card"><b>Kiro</b><span>Steering del proyecto · specs para nuevas temáticas y juegos · agente con un hook que corre las pruebas al cambiar una regla.</span></div>
+ <div class="card"><b>64 pruebas automáticas</b><span>6 son de propiedades (fast-check): 200 partidas al azar buscando trampas. Planté 4 bugs y las pruebas los atraparon.</span></div>
+ <div class="card"><b>45 comprobaciones en producción</b><span>Un script juega contra la demo real, también en GitHub Actions: token falso, Lotería falsa, fuera de turno, puntaje imposible.</span></div>
+ <div class="card"><b>Calidad web</b><span>0 fallas WCAG AA (axe-core) en las dos paletas. Lighthouse: 100 en accesibilidad, buenas prácticas y SEO.</span></div></div>
+ <div class="n">9</div></section>
+
+<section class="s"><div class="row" style="height:100%">
+ <div style="flex:1"><h2>Misión y <span class="g">visión</span></h2>
+ <p><b class="g">Misión:</b> que aprender la nube se sienta como jugar con los amigos.</p>
+ <p style="margin-top:16px"><b class="g">Visión:</b> un arcade abierto donde cada comunidad pone sus temas, sus idiomas y los juegos de su país.</p>
+ <p style="margin-top:36px" class="m">Lo que sigue: WebSocket para la sala en tiempo real · más temáticas · juegos de otros países.</p>
+ <p style="margin-top:40px;font-family:Lilita;font-size:52px">¿Con qué temática cambiarías el Arcade?</p></div>
+ <div style="text-align:center"><div class="row" style="gap:40px">
+  <div><img src="qr-demo.png" style="width:300px;border:6px solid #E8A730;border-radius:18px"><p class="g" style="font-family:Lilita">Juega ahora</p></div>
+  <div><img src="qr-repo.png" style="width:300px;border:6px solid #E8A730;border-radius:18px"><p class="g" style="font-family:Lilita">Código</p></div></div>
+  <p class="m" style="font-size:24px">main.dxvgwnj4b88fe.amplifyapp.com<br>github.com/Siegfried-FS/hackathon-aws-codigofacilito</p>
+  <p style="margin-top:20px;font-family:Lilita;font-size:44px" class="g">Roberto Flores Segundo</p></div></div>
+ <div class="n">10</div></section>
+</body></html>

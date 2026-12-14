@@ -10,6 +10,7 @@ Proyecto del *Hackathon AWS desde Cero* de Código Facilito (11 al 14 de diciemb
 
 - Demo: https://main.dxvgwnj4b88fe.amplifyapp.com
 - Video: https://youtu.be/05w8bMi96rw
+- Presentación: [docs/presentacion.pdf](docs/presentacion.pdf) (10 diapositivas)
 - Autor: Roberto Flores Segundo
 - Licencia: MIT
 
