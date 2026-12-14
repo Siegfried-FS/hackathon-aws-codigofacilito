@@ -1,5 +1,7 @@
 # Arcade Cloud
 
+![Arcade Cloud: los juegos de tu infancia, ahora en la nube](docs/img/inicio.jpg)
+
 **Cuatro juegos web multijugador para aprender los servicios de AWS jugando: Lotería, Pirinola, Papalote y Deploy fallido, en salas privadas con marcador, niveles y narración con voz.**
 
 Proyecto del *Hackathon AWS desde Cero* de Código Facilito (11 al 14 de diciembre de 2026), **Reto 4: Videojuegos**.
@@ -62,6 +64,17 @@ Aprender AWS repitiendo una lista aburre. Aquí cada servicio es una carta, una 
 | **AWS CDK** | Define toda la infraestructura como código. |
 
 Opcional: Amazon Bedrock redacta temáticas nuevas con `npm run generate:theme`, fuera del juego. Arquitectura y costos en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) y [docs/FINOPS.md](docs/FINOPS.md).
+
+## Seguridad
+
+- **El servidor guarda los secretos.** El mazo, los tableros ajenos y la palabra de Deploy fallido viven en DynamoDB. Cada jugador recibe solo su vista (`viewFor` en `backend/src/engine/rooms.ts`), y "¡Lotería!" se valida contra las cartas que de verdad salieron.
+- **Identidad sin datos personales.** Cognito crea una cuenta de invitado con credenciales aleatorias y una política de contraseña de 12 caracteres. API Gateway revisa el JWT de Cognito en cada ruta de salas y de narración. Solo las temáticas son públicas.
+- **Límites de uso.** API Gateway corta a 100 peticiones por segundo (ráfaga de 200), y cada persona puede crear hasta 10 salas por día.
+- **Permisos acotados.** La Lambda solo puede leer y escribir su tabla y su bucket, más `polly:SynthesizeSpeech`. El bucket de audio es privado, exige TLS y solo CloudFront lo lee, con Origin Access Control.
+- **Sitio endurecido.** Amplify envía HSTS, `X-Frame-Options: DENY`, `nosniff` y una CSP que solo permite conectarse a la API, a Cognito y a CloudFront. La interfaz escribe el texto de los jugadores con `textContent`, nunca con `innerHTML`.
+- **Datos que caducan.** Las salas se borran solas con TTL de DynamoDB: 180 días después de la última jugada, o 14 días si nunca se jugó. Los logs duran una semana.
+
+La API acepta CORS de cualquier origen porque se autentica con un token Bearer y no usa cookies, así que otro sitio no puede actuar con la sesión de nadie.
 
 ## Probarlo en local
 
