@@ -63,7 +63,7 @@ Aprender AWS repitiendo una lista aburre. Aquí cada servicio es una carta, una 
 | **Amazon Polly** | Canta las cartas de la Lotería con voz natural. |
 | **AWS CDK** | Define toda la infraestructura como código. |
 
-Opcional: Amazon Bedrock redacta temáticas nuevas con `npm run generate:theme`, fuera del juego. Arquitectura y costos en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) y [docs/FINOPS.md](docs/FINOPS.md).
+Amazon Bedrock redacta temáticas nuevas con `npm run generate:theme`, fuera del juego. La temática **Sistema solar** salió de ahí con Amazon Nova Lite y una persona la revisó antes de publicarla. El registro y los errores corregidos están en [docs/evidencia/BEDROCK.md](docs/evidencia/BEDROCK.md). Arquitectura y costos en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) y [docs/FINOPS.md](docs/FINOPS.md).
 
 ## Seguridad
 
@@ -73,6 +73,8 @@ Opcional: Amazon Bedrock redacta temáticas nuevas con `npm run generate:theme`,
 - **Permisos acotados.** La Lambda solo puede leer y escribir su tabla y su bucket, más `polly:SynthesizeSpeech`. El bucket de audio es privado, exige TLS y solo CloudFront lo lee, con Origin Access Control.
 - **Sitio endurecido.** Amplify envía HSTS, `X-Frame-Options: DENY`, `nosniff` y una CSP que solo permite conectarse a la API, a Cognito y a CloudFront. La interfaz escribe el texto de los jugadores con `textContent`, nunca con `innerHTML`.
 - **Datos que caducan.** Las salas se borran solas con TTL de DynamoDB: 180 días después de la última jugada, o 14 días si nunca se jugó. Los logs duran una semana.
+
+Las trivias son contenido abierto, como un mazo impreso: están en `themes/` dentro del repositorio. El servidor valida cada respuesta y lleva las fichas, así que nadie puede cambiar el resultado desde el navegador.
 
 La API acepta CORS de cualquier origen porque se autentica con un token Bearer y no usa cookies, así que otro sitio no puede actuar con la sesión de nadie.
 

@@ -1,0 +1,394 @@
+{
+  "id": "sistema-solar",
+  "name": "Lotería Solar",
+  "description": "Descubre el sistema solar en esta lotería educativa",
+  "language": "es-MX",
+  "voice": {
+    "polly": "Mia",
+    "alt": "Andres",
+    "engine": "neural",
+    "languageCode": "es-MX"
+  },
+  "levels": [
+    {
+      "id": "mazo-completo",
+      "name": "Mazo completo (24 cartas)",
+      "cardIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": 1,
+      "name": "Sol",
+      "category": "Estrella",
+      "rhyme": "Al centro brilla fuerte...",
+      "desc": "La fuente de luz y calor del sistema.",
+      "image": "icons/ss-1.svg"
+    },
+    {
+      "id": 2,
+      "name": "Mercurio",
+      "category": "Planeta",
+      "rhyme": "El más cercano al Sol...",
+      "desc": "El planeta más pequeño y cercano al Sol.",
+      "image": "icons/ss-2.svg"
+    },
+    {
+      "id": 3,
+      "name": "Venus",
+      "category": "Planeta",
+      "rhyme": "Con nubes de ácido sulfúrico...",
+      "desc": "Con atmósfera espesa y caliente.",
+      "image": "icons/ss-3.svg"
+    },
+    {
+      "id": 4,
+      "name": "Tierra",
+      "category": "Planeta",
+      "rhyme": "El hogar de la humanidad...",
+      "desc": "El tercer planeta desde el Sol.",
+      "image": "icons/ss-4.svg"
+    },
+    {
+      "id": 5,
+      "name": "Marte",
+      "category": "Planeta",
+      "rhyme": "El rojo guerrero marciano...",
+      "desc": "Conocido como el planeta rojo.",
+      "image": "icons/ss-5.svg"
+    },
+    {
+      "id": 6,
+      "name": "Júpiter",
+      "category": "Planeta",
+      "rhyme": "El gigante gaseoso más grande...",
+      "desc": "El planeta más masivo del sistema solar.",
+      "image": "icons/ss-6.svg"
+    },
+    {
+      "id": 7,
+      "name": "Saturno",
+      "category": "Planeta",
+      "rhyme": "Con anillos de hielo y roca...",
+      "desc": "Conocido por sus hermosos anillos.",
+      "image": "icons/ss-7.svg"
+    },
+    {
+      "id": 8,
+      "name": "Urano",
+      "category": "Planeta",
+      "rhyme": "El planeta azul helado...",
+      "desc": "Con una atmósfera fría y azul.",
+      "image": "icons/ss-8.svg"
+    },
+    {
+      "id": 9,
+      "name": "Neptuno",
+      "category": "Planeta",
+      "rhyme": "El viento más rápido en el sistema...",
+      "desc": "Con tormentas intensas y vientos fuertes.",
+      "image": "icons/ss-9.svg"
+    },
+    {
+      "id": 10,
+      "name": "Luna",
+      "category": "Satélite",
+      "rhyme": "Compañera de la Tierra...",
+      "desc": "El único satélite natural de la Tierra.",
+      "image": "icons/ss-10.svg"
+    },
+    {
+      "id": 11,
+      "name": "Europa",
+      "category": "Satélite",
+      "rhyme": "Con un océano escondido...",
+      "desc": "Satélite de Júpiter con un océano subsuperficial.",
+      "image": "icons/ss-11.svg"
+    },
+    {
+      "id": 12,
+      "name": "Titán",
+      "category": "Satélite",
+      "rhyme": "Con lagos de metano...",
+      "desc": "El satélite más grande de Saturno.",
+      "image": "icons/ss-12.svg"
+    },
+    {
+      "id": 13,
+      "name": "Cometa",
+      "category": "Cuerpo Pequeño",
+      "rhyme": "Con una cola brillante...",
+      "desc": "Cuerpo de hielo y polvo que orbita al Sol.",
+      "image": "icons/ss-13.svg"
+    },
+    {
+      "id": 14,
+      "name": "Asteroide",
+      "category": "Cuerpo Pequeño",
+      "rhyme": "Rocas que vagan por el espacio...",
+      "desc": "Pequeños cuerpos rocosos que orbitan el Sol.",
+      "image": "icons/ss-14.svg"
+    },
+    {
+      "id": 15,
+      "name": "Cinturón de Kuiper",
+      "category": "Zona",
+      "rhyme": "Más allá de Neptuno...",
+      "desc": "Zona llena de objetos helados.",
+      "image": "icons/ss-15.svg"
+    },
+    {
+      "id": 16,
+      "name": "Nube de Oort",
+      "category": "Zona",
+      "rhyme": "Donde nacen los cometas, lejísimos del Sol...",
+      "desc": "Esfera distante de cometas.",
+      "image": "icons/ss-16.svg"
+    },
+    {
+      "id": 17,
+      "name": "Fobos",
+      "category": "Satélite",
+      "rhyme": "Luna de Marte pequeña...",
+      "desc": "Una de las lunas de Marte.",
+      "image": "icons/ss-17.svg"
+    },
+    {
+      "id": 18,
+      "name": "Deimos",
+      "category": "Satélite",
+      "rhyme": "Otra luna marciana...",
+      "desc": "Otra luna de Marte, más pequeña.",
+      "image": "icons/ss-18.svg"
+    },
+    {
+      "id": 19,
+      "name": "Tritón",
+      "category": "Satélite",
+      "rhyme": "Gira al revés y escupe géiseres de hielo...",
+      "desc": "Satélite de Neptuno con actividad geológica.",
+      "image": "icons/ss-19.svg"
+    },
+    {
+      "id": 20,
+      "name": "Plutón",
+      "category": "Planeta Enano",
+      "rhyme": "El más lejano en la lista...",
+      "desc": "El planeta enano más conocido.",
+      "image": "icons/ss-20.svg"
+    },
+    {
+      "id": 21,
+      "name": "Eris",
+      "category": "Planeta Enano",
+      "rhyme": "Más allá de Neptuno...",
+      "desc": "Un planeta enano más allá de Neptuno.",
+      "image": "icons/ss-21.svg"
+    },
+    {
+      "id": 22,
+      "name": "Haumea",
+      "category": "Planeta Enano",
+      "rhyme": "Con forma de huevo...",
+      "desc": "Un planeta enano ovalado.",
+      "image": "icons/ss-22.svg"
+    },
+    {
+      "id": 23,
+      "name": "Makemake",
+      "category": "Planeta Enano",
+      "rhyme": "Con su órbita lenta...",
+      "desc": "Un planeta enano distante.",
+      "image": "icons/ss-23.svg"
+    },
+    {
+      "id": 24,
+      "name": "Atmósfera",
+      "category": "Capa",
+      "rhyme": "Envuelve el planeta...",
+      "desc": "La capa de gases que rodea un planeta.",
+      "image": "icons/ss-24.svg"
+    }
+  ],
+  "trivia": [
+    {
+      "q": "¿Cuál es el planeta más grande del sistema solar?",
+      "opts": [
+        "Júpiter",
+        "Saturno",
+        "Urano",
+        "Neptuno"
+      ],
+      "correct": 0,
+      "exp": "Júpiter es el más grande."
+    },
+    {
+      "q": "¿Cuál es el planeta más cercano al Sol?",
+      "opts": [
+        "Mercurio",
+        "Venus",
+        "Tierra",
+        "Marte"
+      ],
+      "correct": 0,
+      "exp": "Mercurio es el más cercano al Sol."
+    },
+    {
+      "q": "¿Qué tipo de planeta es la Tierra?",
+      "opts": [
+        "Rocoso",
+        "Gaseoso",
+        "Helado",
+        "Metálico"
+      ],
+      "correct": 0,
+      "exp": "La Tierra es un planeta rocoso."
+    },
+    {
+      "q": "¿Cuál es el satélite natural de la Tierra?",
+      "opts": [
+        "Sol",
+        "Luna",
+        "Marte",
+        "Júpiter"
+      ],
+      "correct": 1,
+      "exp": "La Luna es el único satélite natural de la Tierra."
+    },
+    {
+      "q": "¿Qué planeta es conocido como el 'planeta rojo'?",
+      "opts": [
+        "Venus",
+        "Marte",
+        "Júpiter",
+        "Saturno"
+      ],
+      "correct": 1,
+      "exp": "Marte es conocido como el planeta rojo."
+    },
+    {
+      "q": "¿Qué satélite de Júpiter podría tener un océano bajo el hielo?",
+      "opts": [
+        "Fobos",
+        "Titán",
+        "Europa",
+        "Tritón"
+      ],
+      "correct": 2,
+      "exp": "Europa tendría un océano de agua líquida bajo su corteza de hielo."
+    },
+    {
+      "q": "¿Qué planeta tiene los anillos más prominentes?",
+      "opts": [
+        "Saturno",
+        "Júpiter",
+        "Urano",
+        "Neptuno"
+      ],
+      "correct": 0,
+      "exp": "Saturno tiene los anillos más prominentes."
+    },
+    {
+      "q": "¿Qué planeta registra la temperatura más baja del sistema solar?",
+      "opts": [
+        "Tierra",
+        "Neptuno",
+        "Marte",
+        "Urano"
+      ],
+      "correct": 3,
+      "exp": "Urano llegó a unos −224 °C; Plutón ya no se considera planeta."
+    },
+    {
+      "q": "¿Qué es el Cinturón de Kuiper?",
+      "opts": [
+        "Un planeta",
+        "Una zona",
+        "Una estrella",
+        "Un satélite"
+      ],
+      "correct": 1,
+      "exp": "El Cinturón de Kuiper es una zona."
+    },
+    {
+      "q": "¿Qué es la Nube de Oort?",
+      "opts": [
+        "Un planeta",
+        "Una zona",
+        "Una estrella",
+        "Un satélite"
+      ],
+      "correct": 1,
+      "exp": "La Nube de Oort es una zona."
+    },
+    {
+      "q": "¿Cuál es el satélite más grande de Saturno?",
+      "opts": [
+        "Titán",
+        "Encelado",
+        "Rea",
+        "Dione"
+      ],
+      "correct": 0,
+      "exp": "Titán es el satélite más grande de Saturno."
+    },
+    {
+      "q": "¿Qué satélite de Neptuno tiene géiseres?",
+      "opts": [
+        "Fobos",
+        "Tritón",
+        "Luna",
+        "Europa"
+      ],
+      "correct": 1,
+      "exp": "Tritón expulsa géiseres de nitrógeno y gira al revés que Neptuno."
+    }
+  ],
+  "roomNames": [
+    "Salón del Sol",
+    "Caverna de Mercurio",
+    "Atmósfera de Venus",
+    "Jardín de la Tierra",
+    "Guarida de Marte",
+    "Gigante Gaseoso",
+    "Anillos de Saturno",
+    "Reino de Urano",
+    "Tempestades de Neptuno",
+    "Oasis Lunar",
+    "Océano de Europa",
+    "Llanuras de Titán",
+    "Viaje al Cometa",
+    "Mina de Asteroides",
+    "Expedición Kuiper",
+    "Viaje a Oort",
+    "Órbita de Fobos",
+    "Sendero de Deimos",
+    "Base de Tritón",
+    "Exilio de Plutón"
+  ]
+}
