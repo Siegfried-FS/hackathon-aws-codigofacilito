@@ -9,7 +9,7 @@
 Proyecto del *Hackathon AWS desde Cero* de Código Facilito (11 al 14 de diciembre de 2026), **Reto 4: Videojuegos**.
 
 - Demo: https://main.dxvgwnj4b88fe.amplifyapp.com
-- Video: https://youtu.be/05w8bMi96rw
+- Video: https://youtu.be/bfipFWyZFUc
 - Presentación: [docs/presentacion.pdf](docs/presentacion.pdf) (10 diapositivas)
 - Autor: Roberto Flores Segundo
 - Licencia: MIT
