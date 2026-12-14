@@ -11,10 +11,17 @@ Proyecto del *Hackathon AWS desde Cero* de Código Facilito (11 al 14 de diciemb
 ## Pruébalo en 2 minutos
 
 1. Abre la [demo](https://main.dxvgwnj4b88fe.amplifyapp.com) en la computadora, escribe un apodo, elige **Lotería AWS** y pulsa **Crear sala**. No pide correo ni contraseña.
-2. Abre el enlace de invitación en el celular o en una ventana privada. Si quieres probar la sala en dos idiomas, cambia ese navegador a **EN** en el menú.
+2. Pulsa **Copiar enlace** y ábrelo en el celular o en una ventana privada. Para ver la sala en dos idiomas, toca **EN** en el menú de ese navegador antes de entrar.
 3. En la computadora elige el nivel **Cloud Practitioner**, pulsa **Repartir tableros e iniciar** y luego **Cantar carta**. Amazon Polly canta la carta y cada jugador marca su propio tablero.
 4. En el celular pulsa **¡Lotería!** sin tener el tablero lleno. El servidor lo rechaza porque compara con las cartas que de verdad salieron.
 5. Cambia a **Deploy fallido** desde el panel del anfitrión. Cada letra equivocada rompe una etapa del pipeline. La palabra no llega al navegador: solo viaja la máscara `_ _ _ _`.
+
+## Capturas
+
+| Laptop en español | Celular en inglés, misma sala |
+|---|---|
+| ![Lotería: Amazon Polly canta la carta AWS WAF y cada jugador marca su tablero](docs/img/loteria.jpg) | ![Tablero propio en el celular, en inglés](docs/img/celular.jpg) |
+| ![Deploy fallido: cada letra mala rompe una etapa del pipeline](docs/img/deploy.jpg) | ![El servidor rechaza una Lotería falsa: faltan 16 cartas](docs/img/rechazo.jpg) |
 
 ## Para qué sirve
 
