@@ -28,6 +28,12 @@ Aprender AWS repitiendo una lista aburre. Aquí cada servicio es una carta, una 
 
 ## Servicios de AWS
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/arquitectura-dark.png">
+  <img src="docs/img/arquitectura.png" alt="Arquitectura de Arcade Cloud: los jugadores obtienen identidad de invitado en Amazon Cognito y mandan cada jugada con su token a Amazon API Gateway, que invoca AWS Lambda; Lambda guarda la sala en Amazon DynamoDB y pide la voz a Amazon Polly, guarda el mp3 en Amazon S3 y Amazon CloudFront lo entrega. AWS Amplify publica el sitio desde GitHub y AWS CDK despliega todo.">
+</picture>
+
+
 | Servicio | Qué hace aquí |
 |---|---|
 | **AWS Amplify Hosting** | Publica el sitio y lo reconstruye con cada `git push`. |

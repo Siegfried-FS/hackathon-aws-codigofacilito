@@ -1,5 +1,12 @@
 # Arquitectura
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/arquitectura-dark.png">
+  <img src="img/arquitectura.png" alt="Arquitectura de Arcade Cloud: los jugadores obtienen identidad de invitado en Amazon Cognito y mandan cada jugada con su token a Amazon API Gateway, que invoca AWS Lambda; Lambda guarda la sala en Amazon DynamoDB y pide la voz a Amazon Polly, guarda el mp3 en Amazon S3 y Amazon CloudFront lo entrega. AWS Amplify publica el sitio desde GitHub y AWS CDK despliega todo.">
+</picture>
+
+Fuente editable: [arquitectura.html](arquitectura.html).
+
 ```mermaid
 flowchart LR
   GH[GitHub repo] -->|push a main| AMP[Amplify Hosting]
