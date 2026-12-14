@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      e2e:
+        description: Run the end-to-end check against the live demo
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Pruebas, typecheck y CDK synth
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run typecheck
+      # Synth needs no AWS credentials: it only builds the CloudFormation template.
+      - run: npm run synth
+
+  e2e:
+    name: Prueba contra la demo
+    if: github.event_name == 'workflow_dispatch' && inputs.e2e
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Public endpoints only, like a browser. Creates one test room that TTL deletes.
+      - run: node scripts/e2e-prod.mjs

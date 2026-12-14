@@ -1,5 +1,7 @@
 # Arcade Cloud
 
+[![CI](https://github.com/Siegfried-FS/hackathon-aws-codigofacilito/actions/workflows/ci.yml/badge.svg)](https://github.com/Siegfried-FS/hackathon-aws-codigofacilito/actions/workflows/ci.yml)
+
 ![Arcade Cloud: los juegos de tu infancia, ahora en la nube](docs/img/inicio.jpg)
 
 **Cuatro juegos web multijugador para aprender los servicios de AWS jugando: Lotería, Pirinola, Papalote y Deploy fallido, en salas privadas con marcador, niveles y narración con voz.**
@@ -91,7 +93,7 @@ npm run dev       # http://localhost:8080 con un almacén en memoria
 
 `npm test` corre 64 pruebas (Vitest) sobre el motor, que es puro y recibe el azar como parámetro. 6 son pruebas de propiedades con fast-check, que revisan cada regla en 200 partidas al azar por corrida. Revisan las reglas de los 4 juegos y que el servidor rechace una Lotería falsa. También comprueban que la vista de cada jugador no incluya el mazo, los tableros ajenos ni la palabra de Deploy fallido, que los apodos no puedan meter marcado y que cada temática tenga cartas suficientes para un tablero de 4x4.
 
-Para probar lo desplegado está `node scripts/e2e-prod.mjs`. El script juega como un navegador contra la demo, sin credenciales de AWS: crea dos invitados en Cognito y juega los 4 juegos por la API real. Revisa lo que el servidor rechaza (token falso, Lotería falsa, jugar fuera de turno, puntaje imposible) y lo que oculta. El último resultado está en [docs/PRUEBAS-E2E.md](docs/PRUEBAS-E2E.md).
+Para probar lo desplegado está `node scripts/e2e-prod.mjs`. El script juega como un navegador contra la demo, sin credenciales de AWS: crea dos invitados en Cognito y juega los 4 juegos por la API real. Revisa lo que el servidor rechaza (token falso, Lotería falsa, jugar fuera de turno, puntaje imposible) y lo que oculta. El último resultado está en [docs/PRUEBAS-E2E.md](docs/PRUEBAS-E2E.md). GitHub Actions corre las pruebas, el typecheck y el synth de CDK en cada push, y la prueba contra la demo cuando se lanza a mano.
 
 ## Desplegar en tu cuenta
 
