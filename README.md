@@ -2,11 +2,19 @@
 
 **Cuatro juegos web multijugador para aprender los servicios de AWS jugando: Lotería, Pirinola, Papalote y Deploy fallido, en salas privadas con marcador, niveles y narración con voz.**
 
-Proyecto del *Hackathon AWS* de Código Facilito (11 al 14 de diciembre de 2026), reto **Videojuegos**.
+Proyecto del *Hackathon AWS desde Cero* de Código Facilito (11 al 14 de diciembre de 2026), **Reto 4: Videojuegos**.
 
 - Demo: https://main.dxvgwnj4b88fe.amplifyapp.com
 - Video: https://youtu.be/05w8bMi96rw
 - Licencia: MIT
+
+## Pruébalo en 2 minutos
+
+1. Abre la [demo](https://main.dxvgwnj4b88fe.amplifyapp.com) en la computadora, escribe un apodo, elige **Lotería AWS** y pulsa **Crear sala**. No pide correo ni contraseña.
+2. Abre el enlace de invitación en el celular o en una ventana privada. Si quieres probar la sala en dos idiomas, cambia ese navegador a **EN** en el menú.
+3. En la computadora elige el nivel **Cloud Practitioner**, pulsa **Repartir tableros e iniciar** y luego **Cantar carta**. Amazon Polly canta la carta y cada jugador marca su propio tablero.
+4. En el celular pulsa **¡Lotería!** sin tener el tablero lleno. El servidor lo rechaza porque compara con las cartas que de verdad salieron.
+5. Cambia a **Deploy fallido** desde el panel del anfitrión. Cada letra equivocada rompe una etapa del pipeline. La palabra no llega al navegador: solo viaja la máscara `_ _ _ _`.
 
 ## Para qué sirve
 
