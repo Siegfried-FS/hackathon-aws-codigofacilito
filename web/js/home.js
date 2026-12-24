@@ -1,7 +1,7 @@
 import { api, ApiError, restoreFromCode } from './api.js';
 import { lang } from './i18n.js';
 import { fa, h, toast } from './dom.js';
-import { GAMES, GAME_ORDER } from './games/catalog.js';
+import { GAMES, GAME_ORDER, EXTERNAL_GAMES } from './games/catalog.js';
 
 const NICK_KEY = 'arcade.nick';
 const RECENT_KEY = 'arcade.rooms';
@@ -125,12 +125,25 @@ export async function renderHome(root) {
       h('div', { class: 'game-card-tags' }, g.tags.map(([i, t], k) => h('span', { class: `tag ${k === 0 ? 'tag-players' : 'tag-type'}` }, fa(i), ` ${t}`)))),
     h('div', { class: 'game-card-arrow' }, fa('chevron-right')));
 
+  const externalGameCard = (g) => h('a', {
+    class: 'game-card game-card--external',
+    href: g.href,
+    target: '_blank',
+    rel: 'noopener noreferrer',
+  },
+    h('div', { class: 'game-card-img' }, h('img', { src: g.cover, alt: `Portada de ${g.name}`, width: 240, height: 240, loading: 'lazy' })),
+    h('div', { class: 'game-card-body' },
+      h('h3', { class: 'game-card-title' }, g.name),
+      h('p', { class: 'game-card-desc' }, g.desc),
+      h('div', { class: 'game-card-tags' }, g.tags.map(([i, t], k) => h('span', { class: `tag ${k === 0 ? 'tag-players' : 'tag-type'}` }, fa(i), ` ${t}`)))),
+    h('div', { class: 'game-card-arrow' }, fa('arrow-up-right-from-square')));
+
   const feature = (icon, title, text) => h('div', { class: 'community-card feature' },
     h('div', { class: 'feature-icon' }, fa(icon)), h('h3', {}, title), h('p', {}, text));
 
   root.replaceChildren(
     h('section', { class: 'hero' }, h('div', { class: 'hero-inner' },
-      h('p', { class: 'hero-eyebrow' }, fa('trophy'), ' Hackathon AWS desde Cero · Código Facilito'),
+      h('p', { class: 'hero-eyebrow' }, fa('cloud'), ' AWS User Group Playa Vicente · Arcade de la Comunidad'),
       h('h1', { class: 'hero-title' }, 'Los juegos de tu infancia,', h('br'), h('span', { class: 'hero-highlight' }, 'ahora en la nube')),
       h('p', { class: 'hero-desc' }, 'Lotería, Pirinola, Papalote y Deploy fallido para aprender los servicios de AWS jugando, en salas privadas de hasta 16 personas con marcador, niveles y narración con voz.'),
       h('div', { class: 'row center' },
@@ -139,7 +152,8 @@ export async function renderHome(root) {
     h('section', { class: 'section', id: 'juegos' }, h('div', { class: 'section-container' },
       h('h2', { class: 'section-title' }, 'Minijuegos del Arcade'),
       h('p', { class: 'section-subtitle' }, 'Tradiciones mexicanas con un toque cloud y un reto de servicios de AWS. Elige uno para empezar tu sala.'),
-      h('div', { class: 'games-grid' }, GAME_ORDER.map((id) => gameCard(GAMES[id]))))),
+      h('div', { class: 'games-grid' }, GAME_ORDER.map((id) => gameCard(GAMES[id]))),
+      h('div', { class: 'external-games' }, EXTERNAL_GAMES.map(externalGameCard)))),
     playPanel,
     h('section', { class: 'section' }, h('div', { class: 'section-container' },
       h('h2', { class: 'section-title' }, 'Cómo funciona el ', h('span', { class: 'section-title-accent' }, 'Arcade')),

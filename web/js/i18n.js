@@ -36,7 +36,7 @@ const EN = {
   'Cambiar paleta de colores': 'Change color palette',
   'Menú': 'Menu',
   'Cargando…': 'Loading…',
-  '· Proyecto participante del Hackathon AWS desde Cero de Código Facilito.': '· Entry in the Código Facilito AWS desde Cero Hackathon.',
+  '· AWS User Group Playa Vicente · Evolución del proyecto del Hackathon AWS desde Cero de Código Facilito.': '· AWS User Group Playa Vicente · Evolved from the Código Facilito AWS desde Cero Hackathon.',
   'Código abierto, licencia MIT © 2026 ·': 'Open source, MIT license © 2026 ·',
   'Repositorio': 'Repository',
   '· Íconos de servicios: AWS Architecture Icons': '· Service icons: AWS Architecture Icons',
@@ -55,7 +55,7 @@ const EN = {
   'Cerrar': 'Close',
 
   // ---- home
-  'Hackathon AWS desde Cero · Código Facilito': 'AWS desde Cero Hackathon · Código Facilito',
+  'AWS User Group Playa Vicente · Arcade de la Comunidad': 'AWS User Group Playa Vicente · Community Arcade',
   'Los juegos de tu infancia,': 'The games we grew up with,',
   'ahora en la nube': 'now in the cloud',
   'Lotería, Pirinola, Papalote y Deploy fallido para aprender los servicios de AWS jugando, en salas privadas de hasta 16 personas con marcador, niveles y narración con voz.':
@@ -125,6 +125,9 @@ const EN = {
   'Adivina el servicio de AWS letra por letra. Cada error rompe una etapa del pipeline y a la sexta hay rollback. Con pistas y puntos para quien lo complete.':
     'Guess the AWS service letter by letter. Every miss breaks a pipeline stage and the sixth one means rollback. With hints and points for whoever completes it.',
   'Cooperativo': 'Co-op',
+  'Plataformero 2D en colaboración con Gustavo Herrera (DevBarrio) y AWSPectrum LATAM: nuestra mascota "El Iguano" salta por Playa Vicente, CDMX y Neza.':
+    '2D platformer built with Gustavo Herrera (DevBarrio) and AWSPectrum LATAM: our mascot "El Iguano" jumps across Playa Vicente, CDMX and Neza.',
+  'Juego externo': 'External game',
 
   // ---- room
   'Entrando…': 'Joining…',

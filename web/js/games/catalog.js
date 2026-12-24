@@ -22,3 +22,15 @@ export const GAMES = {
   },
 };
 export const GAME_ORDER = ['loteria', 'pirinola', 'papalote', 'deploy'];
+
+// External community games linked from the home screen (no backend room state).
+export const EXTERNAL_GAMES = [
+  {
+    id: 'spectrum-runner',
+    name: 'Spectrum Runner',
+    cover: '/assets/covers/spectrum-runner.webp',
+    href: 'https://spectrumprueba.gamer.gd/?i=1',
+    desc: 'Plataformero 2D en colaboración con Gustavo Herrera (DevBarrio) y AWSPectrum LATAM: nuestra mascota "El Iguano" salta por Playa Vicente, CDMX y Neza.',
+    tags: [['handshake', 'DevBarrio · AWSPectrum'], ['arrow-up-right-from-square', 'Juego externo']],
+  },
+];
